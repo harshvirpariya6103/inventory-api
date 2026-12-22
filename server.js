@@ -30,24 +30,20 @@ const getNextId = (list) => {
 };
 
 app.get("/", (req, res) => {
+  res.sendFile(path.join(__dirname, "index.html"));
+});
+
+app.get("/api/status", (req, res) => {
   const products = readData(PRODUCTS_FILE);
   const orders = readData(ORDERS_FILE);
 
   res.json({
     message: "Order & Inventory Manager API is live",
     totalProducts: products.length,
-    totalOrders: orders.length,
-    endpoints: [
-      "GET /products",
-      "GET /products/low-stock",
-      "POST /products",
-      "PATCH /products/:id/stock",
-      "DELETE /products/:id",
-      "GET /orders",
-      "POST /orders"
-    ]
+    totalOrders: orders.length
   });
 });
+
 
 app.get("/products", (req, res) => {
   const products = readData(PRODUCTS_FILE);
