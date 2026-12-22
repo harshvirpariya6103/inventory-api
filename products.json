@@ -1,0 +1,7002 @@
+[
+  {
+    "id": 1,
+    "sku": "SKU-001",
+    "name": "Wireless Mouse",
+    "price": 3069,
+    "stock": 49
+  },
+  {
+    "id": 2,
+    "sku": "SKU-002",
+    "name": "Mechanical Keyboard",
+    "price": 4749,
+    "stock": 138
+  },
+  {
+    "id": 3,
+    "sku": "SKU-003",
+    "name": "USB-C Hub",
+    "price": 4829,
+    "stock": 91
+  },
+  {
+    "id": 4,
+    "sku": "SKU-004",
+    "name": "Bluetooth Speaker",
+    "price": 2489,
+    "stock": 12
+  },
+  {
+    "id": 5,
+    "sku": "SKU-005",
+    "name": "Webcam",
+    "price": 3489,
+    "stock": 128
+  },
+  {
+    "id": 6,
+    "sku": "SKU-006",
+    "name": "Power Bank",
+    "price": 1189,
+    "stock": 56
+  },
+  {
+    "id": 7,
+    "sku": "SKU-007",
+    "name": "Phone Charger",
+    "price": 4789,
+    "stock": 73
+  },
+  {
+    "id": 8,
+    "sku": "SKU-008",
+    "name": "HDMI Cable",
+    "price": 2579,
+    "stock": 54
+  },
+  {
+    "id": 9,
+    "sku": "SKU-009",
+    "name": "Laptop Stand",
+    "price": 1779,
+    "stock": 112
+  },
+  {
+    "id": 10,
+    "sku": "SKU-010",
+    "name": "Wireless Earbuds",
+    "price": 459,
+    "stock": 65
+  },
+  {
+    "id": 11,
+    "sku": "SKU-011",
+    "name": "Wireless Mouse - Variant 2",
+    "price": 1079,
+    "stock": 41
+  },
+  {
+    "id": 12,
+    "sku": "SKU-012",
+    "name": "Mechanical Keyboard - Variant 2",
+    "price": 549,
+    "stock": 113
+  },
+  {
+    "id": 13,
+    "sku": "SKU-013",
+    "name": "USB-C Hub - Variant 2",
+    "price": 4039,
+    "stock": 137
+  },
+  {
+    "id": 14,
+    "sku": "SKU-014",
+    "name": "Bluetooth Speaker - Variant 2",
+    "price": 1969,
+    "stock": 49
+  },
+  {
+    "id": 15,
+    "sku": "SKU-015",
+    "name": "Webcam - Variant 2",
+    "price": 2509,
+    "stock": 83
+  },
+  {
+    "id": 16,
+    "sku": "SKU-016",
+    "name": "Power Bank - Variant 2",
+    "price": 1319,
+    "stock": 103
+  },
+  {
+    "id": 17,
+    "sku": "SKU-017",
+    "name": "Phone Charger - Variant 2",
+    "price": 2259,
+    "stock": 53
+  },
+  {
+    "id": 18,
+    "sku": "SKU-018",
+    "name": "HDMI Cable - Variant 2",
+    "price": 419,
+    "stock": 110
+  },
+  {
+    "id": 19,
+    "sku": "SKU-019",
+    "name": "Laptop Stand - Variant 2",
+    "price": 2489,
+    "stock": 77
+  },
+  {
+    "id": 20,
+    "sku": "SKU-020",
+    "name": "Wireless Earbuds - Variant 2",
+    "price": 1179,
+    "stock": 28
+  },
+  {
+    "id": 21,
+    "sku": "SKU-021",
+    "name": "Wireless Mouse - Variant 3",
+    "price": 3429,
+    "stock": 84
+  },
+  {
+    "id": 22,
+    "sku": "SKU-022",
+    "name": "Mechanical Keyboard - Variant 3",
+    "price": 3499,
+    "stock": 68
+  },
+  {
+    "id": 23,
+    "sku": "SKU-023",
+    "name": "USB-C Hub - Variant 3",
+    "price": 2119,
+    "stock": 97
+  },
+  {
+    "id": 24,
+    "sku": "SKU-024",
+    "name": "Bluetooth Speaker - Variant 3",
+    "price": 1269,
+    "stock": 108
+  },
+  {
+    "id": 25,
+    "sku": "SKU-025",
+    "name": "Webcam - Variant 3",
+    "price": 489,
+    "stock": 103
+  },
+  {
+    "id": 26,
+    "sku": "SKU-026",
+    "name": "Power Bank - Variant 3",
+    "price": 3909,
+    "stock": 107
+  },
+  {
+    "id": 27,
+    "sku": "SKU-027",
+    "name": "Phone Charger - Variant 3",
+    "price": 129,
+    "stock": 118
+  },
+  {
+    "id": 28,
+    "sku": "SKU-028",
+    "name": "HDMI Cable - Variant 3",
+    "price": 1199,
+    "stock": 136
+  },
+  {
+    "id": 29,
+    "sku": "SKU-029",
+    "name": "Laptop Stand - Variant 3",
+    "price": 579,
+    "stock": 88
+  },
+  {
+    "id": 30,
+    "sku": "SKU-030",
+    "name": "Wireless Earbuds - Variant 3",
+    "price": 4169,
+    "stock": 5
+  },
+  {
+    "id": 31,
+    "sku": "SKU-031",
+    "name": "Wireless Mouse - Variant 4",
+    "price": 1989,
+    "stock": 92
+  },
+  {
+    "id": 32,
+    "sku": "SKU-032",
+    "name": "Mechanical Keyboard - Variant 4",
+    "price": 139,
+    "stock": 67
+  },
+  {
+    "id": 33,
+    "sku": "SKU-033",
+    "name": "USB-C Hub - Variant 4",
+    "price": 2979,
+    "stock": 39
+  },
+  {
+    "id": 34,
+    "sku": "SKU-034",
+    "name": "Bluetooth Speaker - Variant 4",
+    "price": 269,
+    "stock": 110
+  },
+  {
+    "id": 35,
+    "sku": "SKU-035",
+    "name": "Webcam - Variant 4",
+    "price": 1019,
+    "stock": 71
+  },
+  {
+    "id": 36,
+    "sku": "SKU-036",
+    "name": "Power Bank - Variant 4",
+    "price": 429,
+    "stock": 38
+  },
+  {
+    "id": 37,
+    "sku": "SKU-037",
+    "name": "Phone Charger - Variant 4",
+    "price": 2169,
+    "stock": 92
+  },
+  {
+    "id": 38,
+    "sku": "SKU-038",
+    "name": "HDMI Cable - Variant 4",
+    "price": 4679,
+    "stock": 145
+  },
+  {
+    "id": 39,
+    "sku": "SKU-039",
+    "name": "Laptop Stand - Variant 4",
+    "price": 2529,
+    "stock": 42
+  },
+  {
+    "id": 40,
+    "sku": "SKU-040",
+    "name": "Wireless Earbuds - Variant 4",
+    "price": 2649,
+    "stock": 130
+  },
+  {
+    "id": 41,
+    "sku": "SKU-041",
+    "name": "Wireless Mouse - Variant 5",
+    "price": 1689,
+    "stock": 46
+  },
+  {
+    "id": 42,
+    "sku": "SKU-042",
+    "name": "Mechanical Keyboard - Variant 5",
+    "price": 3629,
+    "stock": 135
+  },
+  {
+    "id": 43,
+    "sku": "SKU-043",
+    "name": "USB-C Hub - Variant 5",
+    "price": 3589,
+    "stock": 1
+  },
+  {
+    "id": 44,
+    "sku": "SKU-044",
+    "name": "Bluetooth Speaker - Variant 5",
+    "price": 4979,
+    "stock": 21
+  },
+  {
+    "id": 45,
+    "sku": "SKU-045",
+    "name": "Webcam - Variant 5",
+    "price": 429,
+    "stock": 8
+  },
+  {
+    "id": 46,
+    "sku": "SKU-046",
+    "name": "Power Bank - Variant 5",
+    "price": 3039,
+    "stock": 88
+  },
+  {
+    "id": 47,
+    "sku": "SKU-047",
+    "name": "Phone Charger - Variant 5",
+    "price": 2829,
+    "stock": 113
+  },
+  {
+    "id": 48,
+    "sku": "SKU-048",
+    "name": "HDMI Cable - Variant 5",
+    "price": 4389,
+    "stock": 30
+  },
+  {
+    "id": 49,
+    "sku": "SKU-049",
+    "name": "Laptop Stand - Variant 5",
+    "price": 3559,
+    "stock": 117
+  },
+  {
+    "id": 50,
+    "sku": "SKU-050",
+    "name": "Wireless Earbuds - Variant 5",
+    "price": 4149,
+    "stock": 35
+  },
+  {
+    "id": 51,
+    "sku": "SKU-051",
+    "name": "Wireless Mouse - Variant 6",
+    "price": 3609,
+    "stock": 45
+  },
+  {
+    "id": 52,
+    "sku": "SKU-052",
+    "name": "Mechanical Keyboard - Variant 6",
+    "price": 4829,
+    "stock": 51
+  },
+  {
+    "id": 53,
+    "sku": "SKU-053",
+    "name": "USB-C Hub - Variant 6",
+    "price": 3869,
+    "stock": 140
+  },
+  {
+    "id": 54,
+    "sku": "SKU-054",
+    "name": "Bluetooth Speaker - Variant 6",
+    "price": 2379,
+    "stock": 35
+  },
+  {
+    "id": 55,
+    "sku": "SKU-055",
+    "name": "Webcam - Variant 6",
+    "price": 509,
+    "stock": 38
+  },
+  {
+    "id": 56,
+    "sku": "SKU-056",
+    "name": "Power Bank - Variant 6",
+    "price": 4619,
+    "stock": 79
+  },
+  {
+    "id": 57,
+    "sku": "SKU-057",
+    "name": "Phone Charger - Variant 6",
+    "price": 1819,
+    "stock": 96
+  },
+  {
+    "id": 58,
+    "sku": "SKU-058",
+    "name": "HDMI Cable - Variant 6",
+    "price": 439,
+    "stock": 15
+  },
+  {
+    "id": 59,
+    "sku": "SKU-059",
+    "name": "Laptop Stand - Variant 6",
+    "price": 2899,
+    "stock": 140
+  },
+  {
+    "id": 60,
+    "sku": "SKU-060",
+    "name": "Wireless Earbuds - Variant 6",
+    "price": 3619,
+    "stock": 89
+  },
+  {
+    "id": 61,
+    "sku": "SKU-061",
+    "name": "Wireless Mouse - Variant 7",
+    "price": 2469,
+    "stock": 14
+  },
+  {
+    "id": 62,
+    "sku": "SKU-062",
+    "name": "Mechanical Keyboard - Variant 7",
+    "price": 1079,
+    "stock": 71
+  },
+  {
+    "id": 63,
+    "sku": "SKU-063",
+    "name": "USB-C Hub - Variant 7",
+    "price": 3569,
+    "stock": 83
+  },
+  {
+    "id": 64,
+    "sku": "SKU-064",
+    "name": "Bluetooth Speaker - Variant 7",
+    "price": 559,
+    "stock": 71
+  },
+  {
+    "id": 65,
+    "sku": "SKU-065",
+    "name": "Webcam - Variant 7",
+    "price": 4889,
+    "stock": 39
+  },
+  {
+    "id": 66,
+    "sku": "SKU-066",
+    "name": "Power Bank - Variant 7",
+    "price": 1379,
+    "stock": 119
+  },
+  {
+    "id": 67,
+    "sku": "SKU-067",
+    "name": "Phone Charger - Variant 7",
+    "price": 1139,
+    "stock": 108
+  },
+  {
+    "id": 68,
+    "sku": "SKU-068",
+    "name": "HDMI Cable - Variant 7",
+    "price": 669,
+    "stock": 134
+  },
+  {
+    "id": 69,
+    "sku": "SKU-069",
+    "name": "Laptop Stand - Variant 7",
+    "price": 4189,
+    "stock": 81
+  },
+  {
+    "id": 70,
+    "sku": "SKU-070",
+    "name": "Wireless Earbuds - Variant 7",
+    "price": 1349,
+    "stock": 24
+  },
+  {
+    "id": 71,
+    "sku": "SKU-071",
+    "name": "Wireless Mouse - Variant 8",
+    "price": 1529,
+    "stock": 45
+  },
+  {
+    "id": 72,
+    "sku": "SKU-072",
+    "name": "Mechanical Keyboard - Variant 8",
+    "price": 159,
+    "stock": 3
+  },
+  {
+    "id": 73,
+    "sku": "SKU-073",
+    "name": "USB-C Hub - Variant 8",
+    "price": 3339,
+    "stock": 101
+  },
+  {
+    "id": 74,
+    "sku": "SKU-074",
+    "name": "Bluetooth Speaker - Variant 8",
+    "price": 4479,
+    "stock": 117
+  },
+  {
+    "id": 75,
+    "sku": "SKU-075",
+    "name": "Webcam - Variant 8",
+    "price": 3449,
+    "stock": 145
+  },
+  {
+    "id": 76,
+    "sku": "SKU-076",
+    "name": "Power Bank - Variant 8",
+    "price": 319,
+    "stock": 86
+  },
+  {
+    "id": 77,
+    "sku": "SKU-077",
+    "name": "Phone Charger - Variant 8",
+    "price": 1319,
+    "stock": 69
+  },
+  {
+    "id": 78,
+    "sku": "SKU-078",
+    "name": "HDMI Cable - Variant 8",
+    "price": 2509,
+    "stock": 50
+  },
+  {
+    "id": 79,
+    "sku": "SKU-079",
+    "name": "Laptop Stand - Variant 8",
+    "price": 2919,
+    "stock": 137
+  },
+  {
+    "id": 80,
+    "sku": "SKU-080",
+    "name": "Wireless Earbuds - Variant 8",
+    "price": 1709,
+    "stock": 85
+  },
+  {
+    "id": 81,
+    "sku": "SKU-081",
+    "name": "Wireless Mouse - Variant 9",
+    "price": 189,
+    "stock": 34
+  },
+  {
+    "id": 82,
+    "sku": "SKU-082",
+    "name": "Mechanical Keyboard - Variant 9",
+    "price": 1569,
+    "stock": 88
+  },
+  {
+    "id": 83,
+    "sku": "SKU-083",
+    "name": "USB-C Hub - Variant 9",
+    "price": 3569,
+    "stock": 93
+  },
+  {
+    "id": 84,
+    "sku": "SKU-084",
+    "name": "Bluetooth Speaker - Variant 9",
+    "price": 4669,
+    "stock": 103
+  },
+  {
+    "id": 85,
+    "sku": "SKU-085",
+    "name": "Webcam - Variant 9",
+    "price": 2149,
+    "stock": 13
+  },
+  {
+    "id": 86,
+    "sku": "SKU-086",
+    "name": "Power Bank - Variant 9",
+    "price": 3909,
+    "stock": 56
+  },
+  {
+    "id": 87,
+    "sku": "SKU-087",
+    "name": "Phone Charger - Variant 9",
+    "price": 2739,
+    "stock": 16
+  },
+  {
+    "id": 88,
+    "sku": "SKU-088",
+    "name": "HDMI Cable - Variant 9",
+    "price": 1199,
+    "stock": 37
+  },
+  {
+    "id": 89,
+    "sku": "SKU-089",
+    "name": "Laptop Stand - Variant 9",
+    "price": 3499,
+    "stock": 30
+  },
+  {
+    "id": 90,
+    "sku": "SKU-090",
+    "name": "Wireless Earbuds - Variant 9",
+    "price": 839,
+    "stock": 87
+  },
+  {
+    "id": 91,
+    "sku": "SKU-091",
+    "name": "Wireless Mouse - Variant 10",
+    "price": 719,
+    "stock": 94
+  },
+  {
+    "id": 92,
+    "sku": "SKU-092",
+    "name": "Mechanical Keyboard - Variant 10",
+    "price": 219,
+    "stock": 114
+  },
+  {
+    "id": 93,
+    "sku": "SKU-093",
+    "name": "USB-C Hub - Variant 10",
+    "price": 4499,
+    "stock": 51
+  },
+  {
+    "id": 94,
+    "sku": "SKU-094",
+    "name": "Bluetooth Speaker - Variant 10",
+    "price": 3559,
+    "stock": 93
+  },
+  {
+    "id": 95,
+    "sku": "SKU-095",
+    "name": "Webcam - Variant 10",
+    "price": 2719,
+    "stock": 140
+  },
+  {
+    "id": 96,
+    "sku": "SKU-096",
+    "name": "Power Bank - Variant 10",
+    "price": 1159,
+    "stock": 32
+  },
+  {
+    "id": 97,
+    "sku": "SKU-097",
+    "name": "Phone Charger - Variant 10",
+    "price": 2439,
+    "stock": 139
+  },
+  {
+    "id": 98,
+    "sku": "SKU-098",
+    "name": "HDMI Cable - Variant 10",
+    "price": 2939,
+    "stock": 81
+  },
+  {
+    "id": 99,
+    "sku": "SKU-099",
+    "name": "Laptop Stand - Variant 10",
+    "price": 1629,
+    "stock": 77
+  },
+  {
+    "id": 100,
+    "sku": "SKU-100",
+    "name": "Wireless Earbuds - Variant 10",
+    "price": 3859,
+    "stock": 65
+  },
+  {
+    "id": 101,
+    "sku": "SKU-101",
+    "name": "Men's T-Shirt",
+    "price": 1329,
+    "stock": 111
+  },
+  {
+    "id": 102,
+    "sku": "SKU-102",
+    "name": "Women's Top",
+    "price": 1139,
+    "stock": 116
+  },
+  {
+    "id": 103,
+    "sku": "SKU-103",
+    "name": "Jeans",
+    "price": 1619,
+    "stock": 10
+  },
+  {
+    "id": 104,
+    "sku": "SKU-104",
+    "name": "Hoodie",
+    "price": 1349,
+    "stock": 12
+  },
+  {
+    "id": 105,
+    "sku": "SKU-105",
+    "name": "Jacket",
+    "price": 3059,
+    "stock": 87
+  },
+  {
+    "id": 106,
+    "sku": "SKU-106",
+    "name": "Casual Shirt",
+    "price": 3879,
+    "stock": 112
+  },
+  {
+    "id": 107,
+    "sku": "SKU-107",
+    "name": "Sneakers",
+    "price": 2339,
+    "stock": 13
+  },
+  {
+    "id": 108,
+    "sku": "SKU-108",
+    "name": "Backpack",
+    "price": 1469,
+    "stock": 141
+  },
+  {
+    "id": 109,
+    "sku": "SKU-109",
+    "name": "Cap",
+    "price": 3729,
+    "stock": 52
+  },
+  {
+    "id": 110,
+    "sku": "SKU-110",
+    "name": "Wrist Watch",
+    "price": 4959,
+    "stock": 8
+  },
+  {
+    "id": 111,
+    "sku": "SKU-111",
+    "name": "Men's T-Shirt - Variant 2",
+    "price": 4049,
+    "stock": 119
+  },
+  {
+    "id": 112,
+    "sku": "SKU-112",
+    "name": "Women's Top - Variant 2",
+    "price": 3259,
+    "stock": 14
+  },
+  {
+    "id": 113,
+    "sku": "SKU-113",
+    "name": "Jeans - Variant 2",
+    "price": 159,
+    "stock": 105
+  },
+  {
+    "id": 114,
+    "sku": "SKU-114",
+    "name": "Hoodie - Variant 2",
+    "price": 4839,
+    "stock": 115
+  },
+  {
+    "id": 115,
+    "sku": "SKU-115",
+    "name": "Jacket - Variant 2",
+    "price": 3509,
+    "stock": 70
+  },
+  {
+    "id": 116,
+    "sku": "SKU-116",
+    "name": "Casual Shirt - Variant 2",
+    "price": 4039,
+    "stock": 36
+  },
+  {
+    "id": 117,
+    "sku": "SKU-117",
+    "name": "Sneakers - Variant 2",
+    "price": 2589,
+    "stock": 15
+  },
+  {
+    "id": 118,
+    "sku": "SKU-118",
+    "name": "Backpack - Variant 2",
+    "price": 279,
+    "stock": 68
+  },
+  {
+    "id": 119,
+    "sku": "SKU-119",
+    "name": "Cap - Variant 2",
+    "price": 3189,
+    "stock": 31
+  },
+  {
+    "id": 120,
+    "sku": "SKU-120",
+    "name": "Wrist Watch - Variant 2",
+    "price": 3629,
+    "stock": 22
+  },
+  {
+    "id": 121,
+    "sku": "SKU-121",
+    "name": "Men's T-Shirt - Variant 3",
+    "price": 3289,
+    "stock": 115
+  },
+  {
+    "id": 122,
+    "sku": "SKU-122",
+    "name": "Women's Top - Variant 3",
+    "price": 1829,
+    "stock": 133
+  },
+  {
+    "id": 123,
+    "sku": "SKU-123",
+    "name": "Jeans - Variant 3",
+    "price": 3829,
+    "stock": 18
+  },
+  {
+    "id": 124,
+    "sku": "SKU-124",
+    "name": "Hoodie - Variant 3",
+    "price": 849,
+    "stock": 120
+  },
+  {
+    "id": 125,
+    "sku": "SKU-125",
+    "name": "Jacket - Variant 3",
+    "price": 3749,
+    "stock": 106
+  },
+  {
+    "id": 126,
+    "sku": "SKU-126",
+    "name": "Casual Shirt - Variant 3",
+    "price": 649,
+    "stock": 67
+  },
+  {
+    "id": 127,
+    "sku": "SKU-127",
+    "name": "Sneakers - Variant 3",
+    "price": 129,
+    "stock": 61
+  },
+  {
+    "id": 128,
+    "sku": "SKU-128",
+    "name": "Backpack - Variant 3",
+    "price": 1919,
+    "stock": 55
+  },
+  {
+    "id": 129,
+    "sku": "SKU-129",
+    "name": "Cap - Variant 3",
+    "price": 3389,
+    "stock": 136
+  },
+  {
+    "id": 130,
+    "sku": "SKU-130",
+    "name": "Wrist Watch - Variant 3",
+    "price": 589,
+    "stock": 59
+  },
+  {
+    "id": 131,
+    "sku": "SKU-131",
+    "name": "Men's T-Shirt - Variant 4",
+    "price": 3849,
+    "stock": 49
+  },
+  {
+    "id": 132,
+    "sku": "SKU-132",
+    "name": "Women's Top - Variant 4",
+    "price": 3429,
+    "stock": 40
+  },
+  {
+    "id": 133,
+    "sku": "SKU-133",
+    "name": "Jeans - Variant 4",
+    "price": 979,
+    "stock": 150
+  },
+  {
+    "id": 134,
+    "sku": "SKU-134",
+    "name": "Hoodie - Variant 4",
+    "price": 4099,
+    "stock": 49
+  },
+  {
+    "id": 135,
+    "sku": "SKU-135",
+    "name": "Jacket - Variant 4",
+    "price": 2389,
+    "stock": 35
+  },
+  {
+    "id": 136,
+    "sku": "SKU-136",
+    "name": "Casual Shirt - Variant 4",
+    "price": 289,
+    "stock": 48
+  },
+  {
+    "id": 137,
+    "sku": "SKU-137",
+    "name": "Sneakers - Variant 4",
+    "price": 4679,
+    "stock": 132
+  },
+  {
+    "id": 138,
+    "sku": "SKU-138",
+    "name": "Backpack - Variant 4",
+    "price": 4919,
+    "stock": 130
+  },
+  {
+    "id": 139,
+    "sku": "SKU-139",
+    "name": "Cap - Variant 4",
+    "price": 4599,
+    "stock": 58
+  },
+  {
+    "id": 140,
+    "sku": "SKU-140",
+    "name": "Wrist Watch - Variant 4",
+    "price": 629,
+    "stock": 135
+  },
+  {
+    "id": 141,
+    "sku": "SKU-141",
+    "name": "Men's T-Shirt - Variant 5",
+    "price": 4879,
+    "stock": 3
+  },
+  {
+    "id": 142,
+    "sku": "SKU-142",
+    "name": "Women's Top - Variant 5",
+    "price": 1799,
+    "stock": 130
+  },
+  {
+    "id": 143,
+    "sku": "SKU-143",
+    "name": "Jeans - Variant 5",
+    "price": 4719,
+    "stock": 32
+  },
+  {
+    "id": 144,
+    "sku": "SKU-144",
+    "name": "Hoodie - Variant 5",
+    "price": 3049,
+    "stock": 123
+  },
+  {
+    "id": 145,
+    "sku": "SKU-145",
+    "name": "Jacket - Variant 5",
+    "price": 4739,
+    "stock": 32
+  },
+  {
+    "id": 146,
+    "sku": "SKU-146",
+    "name": "Casual Shirt - Variant 5",
+    "price": 659,
+    "stock": 28
+  },
+  {
+    "id": 147,
+    "sku": "SKU-147",
+    "name": "Sneakers - Variant 5",
+    "price": 299,
+    "stock": 114
+  },
+  {
+    "id": 148,
+    "sku": "SKU-148",
+    "name": "Backpack - Variant 5",
+    "price": 3229,
+    "stock": 146
+  },
+  {
+    "id": 149,
+    "sku": "SKU-149",
+    "name": "Cap - Variant 5",
+    "price": 3739,
+    "stock": 23
+  },
+  {
+    "id": 150,
+    "sku": "SKU-150",
+    "name": "Wrist Watch - Variant 5",
+    "price": 1499,
+    "stock": 103
+  },
+  {
+    "id": 151,
+    "sku": "SKU-151",
+    "name": "Men's T-Shirt - Variant 6",
+    "price": 3949,
+    "stock": 34
+  },
+  {
+    "id": 152,
+    "sku": "SKU-152",
+    "name": "Women's Top - Variant 6",
+    "price": 3679,
+    "stock": 15
+  },
+  {
+    "id": 153,
+    "sku": "SKU-153",
+    "name": "Jeans - Variant 6",
+    "price": 689,
+    "stock": 73
+  },
+  {
+    "id": 154,
+    "sku": "SKU-154",
+    "name": "Hoodie - Variant 6",
+    "price": 3599,
+    "stock": 135
+  },
+  {
+    "id": 155,
+    "sku": "SKU-155",
+    "name": "Jacket - Variant 6",
+    "price": 409,
+    "stock": 24
+  },
+  {
+    "id": 156,
+    "sku": "SKU-156",
+    "name": "Casual Shirt - Variant 6",
+    "price": 1619,
+    "stock": 73
+  },
+  {
+    "id": 157,
+    "sku": "SKU-157",
+    "name": "Sneakers - Variant 6",
+    "price": 1299,
+    "stock": 42
+  },
+  {
+    "id": 158,
+    "sku": "SKU-158",
+    "name": "Backpack - Variant 6",
+    "price": 3799,
+    "stock": 99
+  },
+  {
+    "id": 159,
+    "sku": "SKU-159",
+    "name": "Cap - Variant 6",
+    "price": 3449,
+    "stock": 142
+  },
+  {
+    "id": 160,
+    "sku": "SKU-160",
+    "name": "Wrist Watch - Variant 6",
+    "price": 2039,
+    "stock": 38
+  },
+  {
+    "id": 161,
+    "sku": "SKU-161",
+    "name": "Men's T-Shirt - Variant 7",
+    "price": 4169,
+    "stock": 85
+  },
+  {
+    "id": 162,
+    "sku": "SKU-162",
+    "name": "Women's Top - Variant 7",
+    "price": 3659,
+    "stock": 8
+  },
+  {
+    "id": 163,
+    "sku": "SKU-163",
+    "name": "Jeans - Variant 7",
+    "price": 1319,
+    "stock": 78
+  },
+  {
+    "id": 164,
+    "sku": "SKU-164",
+    "name": "Hoodie - Variant 7",
+    "price": 2089,
+    "stock": 61
+  },
+  {
+    "id": 165,
+    "sku": "SKU-165",
+    "name": "Jacket - Variant 7",
+    "price": 2499,
+    "stock": 62
+  },
+  {
+    "id": 166,
+    "sku": "SKU-166",
+    "name": "Casual Shirt - Variant 7",
+    "price": 1119,
+    "stock": 104
+  },
+  {
+    "id": 167,
+    "sku": "SKU-167",
+    "name": "Sneakers - Variant 7",
+    "price": 869,
+    "stock": 42
+  },
+  {
+    "id": 168,
+    "sku": "SKU-168",
+    "name": "Backpack - Variant 7",
+    "price": 2629,
+    "stock": 112
+  },
+  {
+    "id": 169,
+    "sku": "SKU-169",
+    "name": "Cap - Variant 7",
+    "price": 2589,
+    "stock": 49
+  },
+  {
+    "id": 170,
+    "sku": "SKU-170",
+    "name": "Wrist Watch - Variant 7",
+    "price": 4619,
+    "stock": 70
+  },
+  {
+    "id": 171,
+    "sku": "SKU-171",
+    "name": "Men's T-Shirt - Variant 8",
+    "price": 3969,
+    "stock": 6
+  },
+  {
+    "id": 172,
+    "sku": "SKU-172",
+    "name": "Women's Top - Variant 8",
+    "price": 3969,
+    "stock": 48
+  },
+  {
+    "id": 173,
+    "sku": "SKU-173",
+    "name": "Jeans - Variant 8",
+    "price": 1779,
+    "stock": 9
+  },
+  {
+    "id": 174,
+    "sku": "SKU-174",
+    "name": "Hoodie - Variant 8",
+    "price": 1239,
+    "stock": 79
+  },
+  {
+    "id": 175,
+    "sku": "SKU-175",
+    "name": "Jacket - Variant 8",
+    "price": 2789,
+    "stock": 67
+  },
+  {
+    "id": 176,
+    "sku": "SKU-176",
+    "name": "Casual Shirt - Variant 8",
+    "price": 269,
+    "stock": 96
+  },
+  {
+    "id": 177,
+    "sku": "SKU-177",
+    "name": "Sneakers - Variant 8",
+    "price": 749,
+    "stock": 65
+  },
+  {
+    "id": 178,
+    "sku": "SKU-178",
+    "name": "Backpack - Variant 8",
+    "price": 3129,
+    "stock": 94
+  },
+  {
+    "id": 179,
+    "sku": "SKU-179",
+    "name": "Cap - Variant 8",
+    "price": 4059,
+    "stock": 117
+  },
+  {
+    "id": 180,
+    "sku": "SKU-180",
+    "name": "Wrist Watch - Variant 8",
+    "price": 3249,
+    "stock": 67
+  },
+  {
+    "id": 181,
+    "sku": "SKU-181",
+    "name": "Men's T-Shirt - Variant 9",
+    "price": 4449,
+    "stock": 14
+  },
+  {
+    "id": 182,
+    "sku": "SKU-182",
+    "name": "Women's Top - Variant 9",
+    "price": 2419,
+    "stock": 77
+  },
+  {
+    "id": 183,
+    "sku": "SKU-183",
+    "name": "Jeans - Variant 9",
+    "price": 559,
+    "stock": 45
+  },
+  {
+    "id": 184,
+    "sku": "SKU-184",
+    "name": "Hoodie - Variant 9",
+    "price": 3479,
+    "stock": 5
+  },
+  {
+    "id": 185,
+    "sku": "SKU-185",
+    "name": "Jacket - Variant 9",
+    "price": 1999,
+    "stock": 123
+  },
+  {
+    "id": 186,
+    "sku": "SKU-186",
+    "name": "Casual Shirt - Variant 9",
+    "price": 4469,
+    "stock": 11
+  },
+  {
+    "id": 187,
+    "sku": "SKU-187",
+    "name": "Sneakers - Variant 9",
+    "price": 4459,
+    "stock": 98
+  },
+  {
+    "id": 188,
+    "sku": "SKU-188",
+    "name": "Backpack - Variant 9",
+    "price": 319,
+    "stock": 90
+  },
+  {
+    "id": 189,
+    "sku": "SKU-189",
+    "name": "Cap - Variant 9",
+    "price": 389,
+    "stock": 59
+  },
+  {
+    "id": 190,
+    "sku": "SKU-190",
+    "name": "Wrist Watch - Variant 9",
+    "price": 109,
+    "stock": 97
+  },
+  {
+    "id": 191,
+    "sku": "SKU-191",
+    "name": "Men's T-Shirt - Variant 10",
+    "price": 739,
+    "stock": 125
+  },
+  {
+    "id": 192,
+    "sku": "SKU-192",
+    "name": "Women's Top - Variant 10",
+    "price": 2099,
+    "stock": 26
+  },
+  {
+    "id": 193,
+    "sku": "SKU-193",
+    "name": "Jeans - Variant 10",
+    "price": 4789,
+    "stock": 47
+  },
+  {
+    "id": 194,
+    "sku": "SKU-194",
+    "name": "Hoodie - Variant 10",
+    "price": 2249,
+    "stock": 112
+  },
+  {
+    "id": 195,
+    "sku": "SKU-195",
+    "name": "Jacket - Variant 10",
+    "price": 1479,
+    "stock": 94
+  },
+  {
+    "id": 196,
+    "sku": "SKU-196",
+    "name": "Casual Shirt - Variant 10",
+    "price": 4299,
+    "stock": 54
+  },
+  {
+    "id": 197,
+    "sku": "SKU-197",
+    "name": "Sneakers - Variant 10",
+    "price": 3599,
+    "stock": 72
+  },
+  {
+    "id": 198,
+    "sku": "SKU-198",
+    "name": "Backpack - Variant 10",
+    "price": 4469,
+    "stock": 101
+  },
+  {
+    "id": 199,
+    "sku": "SKU-199",
+    "name": "Cap - Variant 10",
+    "price": 799,
+    "stock": 42
+  },
+  {
+    "id": 200,
+    "sku": "SKU-200",
+    "name": "Wrist Watch - Variant 10",
+    "price": 2739,
+    "stock": 124
+  },
+  {
+    "id": 201,
+    "sku": "SKU-201",
+    "name": "Water Bottle",
+    "price": 1619,
+    "stock": 59
+  },
+  {
+    "id": 202,
+    "sku": "SKU-202",
+    "name": "Coffee Mug",
+    "price": 2249,
+    "stock": 134
+  },
+  {
+    "id": 203,
+    "sku": "SKU-203",
+    "name": "Storage Container",
+    "price": 329,
+    "stock": 13
+  },
+  {
+    "id": 204,
+    "sku": "SKU-204",
+    "name": "Bedsheet Set",
+    "price": 2809,
+    "stock": 27
+  },
+  {
+    "id": 205,
+    "sku": "SKU-205",
+    "name": "Pillow",
+    "price": 3749,
+    "stock": 2
+  },
+  {
+    "id": 206,
+    "sku": "SKU-206",
+    "name": "Table Lamp",
+    "price": 3949,
+    "stock": 125
+  },
+  {
+    "id": 207,
+    "sku": "SKU-207",
+    "name": "Lunch Box",
+    "price": 1559,
+    "stock": 116
+  },
+  {
+    "id": 208,
+    "sku": "SKU-208",
+    "name": "Frying Pan",
+    "price": 3299,
+    "stock": 95
+  },
+  {
+    "id": 209,
+    "sku": "SKU-209",
+    "name": "Wall Clock",
+    "price": 3289,
+    "stock": 73
+  },
+  {
+    "id": 210,
+    "sku": "SKU-210",
+    "name": "Laundry Basket",
+    "price": 789,
+    "stock": 93
+  },
+  {
+    "id": 211,
+    "sku": "SKU-211",
+    "name": "Water Bottle - Variant 2",
+    "price": 4929,
+    "stock": 122
+  },
+  {
+    "id": 212,
+    "sku": "SKU-212",
+    "name": "Coffee Mug - Variant 2",
+    "price": 1339,
+    "stock": 34
+  },
+  {
+    "id": 213,
+    "sku": "SKU-213",
+    "name": "Storage Container - Variant 2",
+    "price": 4039,
+    "stock": 113
+  },
+  {
+    "id": 214,
+    "sku": "SKU-214",
+    "name": "Bedsheet Set - Variant 2",
+    "price": 3899,
+    "stock": 16
+  },
+  {
+    "id": 215,
+    "sku": "SKU-215",
+    "name": "Pillow - Variant 2",
+    "price": 2079,
+    "stock": 25
+  },
+  {
+    "id": 216,
+    "sku": "SKU-216",
+    "name": "Table Lamp - Variant 2",
+    "price": 3279,
+    "stock": 123
+  },
+  {
+    "id": 217,
+    "sku": "SKU-217",
+    "name": "Lunch Box - Variant 2",
+    "price": 589,
+    "stock": 138
+  },
+  {
+    "id": 218,
+    "sku": "SKU-218",
+    "name": "Frying Pan - Variant 2",
+    "price": 409,
+    "stock": 116
+  },
+  {
+    "id": 219,
+    "sku": "SKU-219",
+    "name": "Wall Clock - Variant 2",
+    "price": 1489,
+    "stock": 88
+  },
+  {
+    "id": 220,
+    "sku": "SKU-220",
+    "name": "Laundry Basket - Variant 2",
+    "price": 4349,
+    "stock": 97
+  },
+  {
+    "id": 221,
+    "sku": "SKU-221",
+    "name": "Water Bottle - Variant 3",
+    "price": 939,
+    "stock": 19
+  },
+  {
+    "id": 222,
+    "sku": "SKU-222",
+    "name": "Coffee Mug - Variant 3",
+    "price": 2939,
+    "stock": 59
+  },
+  {
+    "id": 223,
+    "sku": "SKU-223",
+    "name": "Storage Container - Variant 3",
+    "price": 4529,
+    "stock": 137
+  },
+  {
+    "id": 224,
+    "sku": "SKU-224",
+    "name": "Bedsheet Set - Variant 3",
+    "price": 2709,
+    "stock": 106
+  },
+  {
+    "id": 225,
+    "sku": "SKU-225",
+    "name": "Pillow - Variant 3",
+    "price": 3879,
+    "stock": 107
+  },
+  {
+    "id": 226,
+    "sku": "SKU-226",
+    "name": "Table Lamp - Variant 3",
+    "price": 3999,
+    "stock": 44
+  },
+  {
+    "id": 227,
+    "sku": "SKU-227",
+    "name": "Lunch Box - Variant 3",
+    "price": 4759,
+    "stock": 13
+  },
+  {
+    "id": 228,
+    "sku": "SKU-228",
+    "name": "Frying Pan - Variant 3",
+    "price": 2009,
+    "stock": 149
+  },
+  {
+    "id": 229,
+    "sku": "SKU-229",
+    "name": "Wall Clock - Variant 3",
+    "price": 619,
+    "stock": 3
+  },
+  {
+    "id": 230,
+    "sku": "SKU-230",
+    "name": "Laundry Basket - Variant 3",
+    "price": 969,
+    "stock": 65
+  },
+  {
+    "id": 231,
+    "sku": "SKU-231",
+    "name": "Water Bottle - Variant 4",
+    "price": 4289,
+    "stock": 40
+  },
+  {
+    "id": 232,
+    "sku": "SKU-232",
+    "name": "Coffee Mug - Variant 4",
+    "price": 2799,
+    "stock": 32
+  },
+  {
+    "id": 233,
+    "sku": "SKU-233",
+    "name": "Storage Container - Variant 4",
+    "price": 2969,
+    "stock": 73
+  },
+  {
+    "id": 234,
+    "sku": "SKU-234",
+    "name": "Bedsheet Set - Variant 4",
+    "price": 2799,
+    "stock": 145
+  },
+  {
+    "id": 235,
+    "sku": "SKU-235",
+    "name": "Pillow - Variant 4",
+    "price": 3069,
+    "stock": 63
+  },
+  {
+    "id": 236,
+    "sku": "SKU-236",
+    "name": "Table Lamp - Variant 4",
+    "price": 2919,
+    "stock": 144
+  },
+  {
+    "id": 237,
+    "sku": "SKU-237",
+    "name": "Lunch Box - Variant 4",
+    "price": 3839,
+    "stock": 22
+  },
+  {
+    "id": 238,
+    "sku": "SKU-238",
+    "name": "Frying Pan - Variant 4",
+    "price": 1079,
+    "stock": 35
+  },
+  {
+    "id": 239,
+    "sku": "SKU-239",
+    "name": "Wall Clock - Variant 4",
+    "price": 359,
+    "stock": 143
+  },
+  {
+    "id": 240,
+    "sku": "SKU-240",
+    "name": "Laundry Basket - Variant 4",
+    "price": 1059,
+    "stock": 121
+  },
+  {
+    "id": 241,
+    "sku": "SKU-241",
+    "name": "Water Bottle - Variant 5",
+    "price": 709,
+    "stock": 37
+  },
+  {
+    "id": 242,
+    "sku": "SKU-242",
+    "name": "Coffee Mug - Variant 5",
+    "price": 2559,
+    "stock": 127
+  },
+  {
+    "id": 243,
+    "sku": "SKU-243",
+    "name": "Storage Container - Variant 5",
+    "price": 1659,
+    "stock": 47
+  },
+  {
+    "id": 244,
+    "sku": "SKU-244",
+    "name": "Bedsheet Set - Variant 5",
+    "price": 809,
+    "stock": 47
+  },
+  {
+    "id": 245,
+    "sku": "SKU-245",
+    "name": "Pillow - Variant 5",
+    "price": 909,
+    "stock": 127
+  },
+  {
+    "id": 246,
+    "sku": "SKU-246",
+    "name": "Table Lamp - Variant 5",
+    "price": 2269,
+    "stock": 123
+  },
+  {
+    "id": 247,
+    "sku": "SKU-247",
+    "name": "Lunch Box - Variant 5",
+    "price": 4149,
+    "stock": 15
+  },
+  {
+    "id": 248,
+    "sku": "SKU-248",
+    "name": "Frying Pan - Variant 5",
+    "price": 969,
+    "stock": 91
+  },
+  {
+    "id": 249,
+    "sku": "SKU-249",
+    "name": "Wall Clock - Variant 5",
+    "price": 4219,
+    "stock": 19
+  },
+  {
+    "id": 250,
+    "sku": "SKU-250",
+    "name": "Laundry Basket - Variant 5",
+    "price": 3009,
+    "stock": 64
+  },
+  {
+    "id": 251,
+    "sku": "SKU-251",
+    "name": "Water Bottle - Variant 6",
+    "price": 1009,
+    "stock": 1
+  },
+  {
+    "id": 252,
+    "sku": "SKU-252",
+    "name": "Coffee Mug - Variant 6",
+    "price": 129,
+    "stock": 82
+  },
+  {
+    "id": 253,
+    "sku": "SKU-253",
+    "name": "Storage Container - Variant 6",
+    "price": 289,
+    "stock": 39
+  },
+  {
+    "id": 254,
+    "sku": "SKU-254",
+    "name": "Bedsheet Set - Variant 6",
+    "price": 1459,
+    "stock": 58
+  },
+  {
+    "id": 255,
+    "sku": "SKU-255",
+    "name": "Pillow - Variant 6",
+    "price": 4879,
+    "stock": 40
+  },
+  {
+    "id": 256,
+    "sku": "SKU-256",
+    "name": "Table Lamp - Variant 6",
+    "price": 3779,
+    "stock": 104
+  },
+  {
+    "id": 257,
+    "sku": "SKU-257",
+    "name": "Lunch Box - Variant 6",
+    "price": 1349,
+    "stock": 50
+  },
+  {
+    "id": 258,
+    "sku": "SKU-258",
+    "name": "Frying Pan - Variant 6",
+    "price": 1739,
+    "stock": 37
+  },
+  {
+    "id": 259,
+    "sku": "SKU-259",
+    "name": "Wall Clock - Variant 6",
+    "price": 4049,
+    "stock": 148
+  },
+  {
+    "id": 260,
+    "sku": "SKU-260",
+    "name": "Laundry Basket - Variant 6",
+    "price": 1809,
+    "stock": 89
+  },
+  {
+    "id": 261,
+    "sku": "SKU-261",
+    "name": "Water Bottle - Variant 7",
+    "price": 4909,
+    "stock": 98
+  },
+  {
+    "id": 262,
+    "sku": "SKU-262",
+    "name": "Coffee Mug - Variant 7",
+    "price": 1729,
+    "stock": 57
+  },
+  {
+    "id": 263,
+    "sku": "SKU-263",
+    "name": "Storage Container - Variant 7",
+    "price": 3029,
+    "stock": 77
+  },
+  {
+    "id": 264,
+    "sku": "SKU-264",
+    "name": "Bedsheet Set - Variant 7",
+    "price": 1599,
+    "stock": 73
+  },
+  {
+    "id": 265,
+    "sku": "SKU-265",
+    "name": "Pillow - Variant 7",
+    "price": 2739,
+    "stock": 108
+  },
+  {
+    "id": 266,
+    "sku": "SKU-266",
+    "name": "Table Lamp - Variant 7",
+    "price": 4139,
+    "stock": 40
+  },
+  {
+    "id": 267,
+    "sku": "SKU-267",
+    "name": "Lunch Box - Variant 7",
+    "price": 3479,
+    "stock": 37
+  },
+  {
+    "id": 268,
+    "sku": "SKU-268",
+    "name": "Frying Pan - Variant 7",
+    "price": 3749,
+    "stock": 2
+  },
+  {
+    "id": 269,
+    "sku": "SKU-269",
+    "name": "Wall Clock - Variant 7",
+    "price": 2029,
+    "stock": 27
+  },
+  {
+    "id": 270,
+    "sku": "SKU-270",
+    "name": "Laundry Basket - Variant 7",
+    "price": 2799,
+    "stock": 111
+  },
+  {
+    "id": 271,
+    "sku": "SKU-271",
+    "name": "Water Bottle - Variant 8",
+    "price": 4309,
+    "stock": 46
+  },
+  {
+    "id": 272,
+    "sku": "SKU-272",
+    "name": "Coffee Mug - Variant 8",
+    "price": 1379,
+    "stock": 54
+  },
+  {
+    "id": 273,
+    "sku": "SKU-273",
+    "name": "Storage Container - Variant 8",
+    "price": 2379,
+    "stock": 126
+  },
+  {
+    "id": 274,
+    "sku": "SKU-274",
+    "name": "Bedsheet Set - Variant 8",
+    "price": 4829,
+    "stock": 147
+  },
+  {
+    "id": 275,
+    "sku": "SKU-275",
+    "name": "Pillow - Variant 8",
+    "price": 1169,
+    "stock": 32
+  },
+  {
+    "id": 276,
+    "sku": "SKU-276",
+    "name": "Table Lamp - Variant 8",
+    "price": 629,
+    "stock": 20
+  },
+  {
+    "id": 277,
+    "sku": "SKU-277",
+    "name": "Lunch Box - Variant 8",
+    "price": 2219,
+    "stock": 101
+  },
+  {
+    "id": 278,
+    "sku": "SKU-278",
+    "name": "Frying Pan - Variant 8",
+    "price": 4579,
+    "stock": 2
+  },
+  {
+    "id": 279,
+    "sku": "SKU-279",
+    "name": "Wall Clock - Variant 8",
+    "price": 1649,
+    "stock": 44
+  },
+  {
+    "id": 280,
+    "sku": "SKU-280",
+    "name": "Laundry Basket - Variant 8",
+    "price": 3259,
+    "stock": 32
+  },
+  {
+    "id": 281,
+    "sku": "SKU-281",
+    "name": "Water Bottle - Variant 9",
+    "price": 2659,
+    "stock": 103
+  },
+  {
+    "id": 282,
+    "sku": "SKU-282",
+    "name": "Coffee Mug - Variant 9",
+    "price": 409,
+    "stock": 90
+  },
+  {
+    "id": 283,
+    "sku": "SKU-283",
+    "name": "Storage Container - Variant 9",
+    "price": 3239,
+    "stock": 20
+  },
+  {
+    "id": 284,
+    "sku": "SKU-284",
+    "name": "Bedsheet Set - Variant 9",
+    "price": 3609,
+    "stock": 45
+  },
+  {
+    "id": 285,
+    "sku": "SKU-285",
+    "name": "Pillow - Variant 9",
+    "price": 1139,
+    "stock": 142
+  },
+  {
+    "id": 286,
+    "sku": "SKU-286",
+    "name": "Table Lamp - Variant 9",
+    "price": 4499,
+    "stock": 78
+  },
+  {
+    "id": 287,
+    "sku": "SKU-287",
+    "name": "Lunch Box - Variant 9",
+    "price": 4099,
+    "stock": 0
+  },
+  {
+    "id": 288,
+    "sku": "SKU-288",
+    "name": "Frying Pan - Variant 9",
+    "price": 979,
+    "stock": 13
+  },
+  {
+    "id": 289,
+    "sku": "SKU-289",
+    "name": "Wall Clock - Variant 9",
+    "price": 2069,
+    "stock": 93
+  },
+  {
+    "id": 290,
+    "sku": "SKU-290",
+    "name": "Laundry Basket - Variant 9",
+    "price": 3769,
+    "stock": 129
+  },
+  {
+    "id": 291,
+    "sku": "SKU-291",
+    "name": "Water Bottle - Variant 10",
+    "price": 1119,
+    "stock": 135
+  },
+  {
+    "id": 292,
+    "sku": "SKU-292",
+    "name": "Coffee Mug - Variant 10",
+    "price": 2569,
+    "stock": 38
+  },
+  {
+    "id": 293,
+    "sku": "SKU-293",
+    "name": "Storage Container - Variant 10",
+    "price": 1279,
+    "stock": 92
+  },
+  {
+    "id": 294,
+    "sku": "SKU-294",
+    "name": "Bedsheet Set - Variant 10",
+    "price": 979,
+    "stock": 3
+  },
+  {
+    "id": 295,
+    "sku": "SKU-295",
+    "name": "Pillow - Variant 10",
+    "price": 2629,
+    "stock": 119
+  },
+  {
+    "id": 296,
+    "sku": "SKU-296",
+    "name": "Table Lamp - Variant 10",
+    "price": 3979,
+    "stock": 60
+  },
+  {
+    "id": 297,
+    "sku": "SKU-297",
+    "name": "Lunch Box - Variant 10",
+    "price": 1679,
+    "stock": 112
+  },
+  {
+    "id": 298,
+    "sku": "SKU-298",
+    "name": "Frying Pan - Variant 10",
+    "price": 1739,
+    "stock": 17
+  },
+  {
+    "id": 299,
+    "sku": "SKU-299",
+    "name": "Wall Clock - Variant 10",
+    "price": 2249,
+    "stock": 112
+  },
+  {
+    "id": 300,
+    "sku": "SKU-300",
+    "name": "Laundry Basket - Variant 10",
+    "price": 1909,
+    "stock": 9
+  },
+  {
+    "id": 301,
+    "sku": "SKU-301",
+    "name": "Notebook",
+    "price": 3659,
+    "stock": 89
+  },
+  {
+    "id": 302,
+    "sku": "SKU-302",
+    "name": "Ball Pen Set",
+    "price": 2589,
+    "stock": 10
+  },
+  {
+    "id": 303,
+    "sku": "SKU-303",
+    "name": "Marker Set",
+    "price": 4199,
+    "stock": 18
+  },
+  {
+    "id": 304,
+    "sku": "SKU-304",
+    "name": "Desk Organizer",
+    "price": 1969,
+    "stock": 88
+  },
+  {
+    "id": 305,
+    "sku": "SKU-305",
+    "name": "Planner",
+    "price": 3019,
+    "stock": 83
+  },
+  {
+    "id": 306,
+    "sku": "SKU-306",
+    "name": "Sketchbook",
+    "price": 449,
+    "stock": 14
+  },
+  {
+    "id": 307,
+    "sku": "SKU-307",
+    "name": "Pencil Box",
+    "price": 509,
+    "stock": 119
+  },
+  {
+    "id": 308,
+    "sku": "SKU-308",
+    "name": "Sticky Notes",
+    "price": 2029,
+    "stock": 76
+  },
+  {
+    "id": 309,
+    "sku": "SKU-309",
+    "name": "Stapler",
+    "price": 1239,
+    "stock": 70
+  },
+  {
+    "id": 310,
+    "sku": "SKU-310",
+    "name": "Document Folder",
+    "price": 4179,
+    "stock": 55
+  },
+  {
+    "id": 311,
+    "sku": "SKU-311",
+    "name": "Notebook - Variant 2",
+    "price": 989,
+    "stock": 137
+  },
+  {
+    "id": 312,
+    "sku": "SKU-312",
+    "name": "Ball Pen Set - Variant 2",
+    "price": 1129,
+    "stock": 34
+  },
+  {
+    "id": 313,
+    "sku": "SKU-313",
+    "name": "Marker Set - Variant 2",
+    "price": 2739,
+    "stock": 131
+  },
+  {
+    "id": 314,
+    "sku": "SKU-314",
+    "name": "Desk Organizer - Variant 2",
+    "price": 1559,
+    "stock": 68
+  },
+  {
+    "id": 315,
+    "sku": "SKU-315",
+    "name": "Planner - Variant 2",
+    "price": 4099,
+    "stock": 148
+  },
+  {
+    "id": 316,
+    "sku": "SKU-316",
+    "name": "Sketchbook - Variant 2",
+    "price": 619,
+    "stock": 36
+  },
+  {
+    "id": 317,
+    "sku": "SKU-317",
+    "name": "Pencil Box - Variant 2",
+    "price": 1919,
+    "stock": 7
+  },
+  {
+    "id": 318,
+    "sku": "SKU-318",
+    "name": "Sticky Notes - Variant 2",
+    "price": 4879,
+    "stock": 46
+  },
+  {
+    "id": 319,
+    "sku": "SKU-319",
+    "name": "Stapler - Variant 2",
+    "price": 3219,
+    "stock": 106
+  },
+  {
+    "id": 320,
+    "sku": "SKU-320",
+    "name": "Document Folder - Variant 2",
+    "price": 3519,
+    "stock": 80
+  },
+  {
+    "id": 321,
+    "sku": "SKU-321",
+    "name": "Notebook - Variant 3",
+    "price": 3139,
+    "stock": 72
+  },
+  {
+    "id": 322,
+    "sku": "SKU-322",
+    "name": "Ball Pen Set - Variant 3",
+    "price": 2009,
+    "stock": 145
+  },
+  {
+    "id": 323,
+    "sku": "SKU-323",
+    "name": "Marker Set - Variant 3",
+    "price": 1819,
+    "stock": 37
+  },
+  {
+    "id": 324,
+    "sku": "SKU-324",
+    "name": "Desk Organizer - Variant 3",
+    "price": 2219,
+    "stock": 130
+  },
+  {
+    "id": 325,
+    "sku": "SKU-325",
+    "name": "Planner - Variant 3",
+    "price": 2749,
+    "stock": 57
+  },
+  {
+    "id": 326,
+    "sku": "SKU-326",
+    "name": "Sketchbook - Variant 3",
+    "price": 2319,
+    "stock": 15
+  },
+  {
+    "id": 327,
+    "sku": "SKU-327",
+    "name": "Pencil Box - Variant 3",
+    "price": 219,
+    "stock": 78
+  },
+  {
+    "id": 328,
+    "sku": "SKU-328",
+    "name": "Sticky Notes - Variant 3",
+    "price": 1989,
+    "stock": 50
+  },
+  {
+    "id": 329,
+    "sku": "SKU-329",
+    "name": "Stapler - Variant 3",
+    "price": 1299,
+    "stock": 84
+  },
+  {
+    "id": 330,
+    "sku": "SKU-330",
+    "name": "Document Folder - Variant 3",
+    "price": 4099,
+    "stock": 43
+  },
+  {
+    "id": 331,
+    "sku": "SKU-331",
+    "name": "Notebook - Variant 4",
+    "price": 479,
+    "stock": 79
+  },
+  {
+    "id": 332,
+    "sku": "SKU-332",
+    "name": "Ball Pen Set - Variant 4",
+    "price": 509,
+    "stock": 78
+  },
+  {
+    "id": 333,
+    "sku": "SKU-333",
+    "name": "Marker Set - Variant 4",
+    "price": 2849,
+    "stock": 69
+  },
+  {
+    "id": 334,
+    "sku": "SKU-334",
+    "name": "Desk Organizer - Variant 4",
+    "price": 869,
+    "stock": 88
+  },
+  {
+    "id": 335,
+    "sku": "SKU-335",
+    "name": "Planner - Variant 4",
+    "price": 189,
+    "stock": 56
+  },
+  {
+    "id": 336,
+    "sku": "SKU-336",
+    "name": "Sketchbook - Variant 4",
+    "price": 1329,
+    "stock": 8
+  },
+  {
+    "id": 337,
+    "sku": "SKU-337",
+    "name": "Pencil Box - Variant 4",
+    "price": 2799,
+    "stock": 1
+  },
+  {
+    "id": 338,
+    "sku": "SKU-338",
+    "name": "Sticky Notes - Variant 4",
+    "price": 1569,
+    "stock": 148
+  },
+  {
+    "id": 339,
+    "sku": "SKU-339",
+    "name": "Stapler - Variant 4",
+    "price": 2139,
+    "stock": 21
+  },
+  {
+    "id": 340,
+    "sku": "SKU-340",
+    "name": "Document Folder - Variant 4",
+    "price": 2449,
+    "stock": 87
+  },
+  {
+    "id": 341,
+    "sku": "SKU-341",
+    "name": "Notebook - Variant 5",
+    "price": 3979,
+    "stock": 25
+  },
+  {
+    "id": 342,
+    "sku": "SKU-342",
+    "name": "Ball Pen Set - Variant 5",
+    "price": 2149,
+    "stock": 97
+  },
+  {
+    "id": 343,
+    "sku": "SKU-343",
+    "name": "Marker Set - Variant 5",
+    "price": 2079,
+    "stock": 85
+  },
+  {
+    "id": 344,
+    "sku": "SKU-344",
+    "name": "Desk Organizer - Variant 5",
+    "price": 3819,
+    "stock": 106
+  },
+  {
+    "id": 345,
+    "sku": "SKU-345",
+    "name": "Planner - Variant 5",
+    "price": 449,
+    "stock": 147
+  },
+  {
+    "id": 346,
+    "sku": "SKU-346",
+    "name": "Sketchbook - Variant 5",
+    "price": 649,
+    "stock": 66
+  },
+  {
+    "id": 347,
+    "sku": "SKU-347",
+    "name": "Pencil Box - Variant 5",
+    "price": 1669,
+    "stock": 140
+  },
+  {
+    "id": 348,
+    "sku": "SKU-348",
+    "name": "Sticky Notes - Variant 5",
+    "price": 2499,
+    "stock": 18
+  },
+  {
+    "id": 349,
+    "sku": "SKU-349",
+    "name": "Stapler - Variant 5",
+    "price": 2239,
+    "stock": 50
+  },
+  {
+    "id": 350,
+    "sku": "SKU-350",
+    "name": "Document Folder - Variant 5",
+    "price": 879,
+    "stock": 5
+  },
+  {
+    "id": 351,
+    "sku": "SKU-351",
+    "name": "Notebook - Variant 6",
+    "price": 1249,
+    "stock": 125
+  },
+  {
+    "id": 352,
+    "sku": "SKU-352",
+    "name": "Ball Pen Set - Variant 6",
+    "price": 909,
+    "stock": 28
+  },
+  {
+    "id": 353,
+    "sku": "SKU-353",
+    "name": "Marker Set - Variant 6",
+    "price": 529,
+    "stock": 133
+  },
+  {
+    "id": 354,
+    "sku": "SKU-354",
+    "name": "Desk Organizer - Variant 6",
+    "price": 4149,
+    "stock": 41
+  },
+  {
+    "id": 355,
+    "sku": "SKU-355",
+    "name": "Planner - Variant 6",
+    "price": 4759,
+    "stock": 134
+  },
+  {
+    "id": 356,
+    "sku": "SKU-356",
+    "name": "Sketchbook - Variant 6",
+    "price": 3129,
+    "stock": 72
+  },
+  {
+    "id": 357,
+    "sku": "SKU-357",
+    "name": "Pencil Box - Variant 6",
+    "price": 1059,
+    "stock": 97
+  },
+  {
+    "id": 358,
+    "sku": "SKU-358",
+    "name": "Sticky Notes - Variant 6",
+    "price": 4269,
+    "stock": 118
+  },
+  {
+    "id": 359,
+    "sku": "SKU-359",
+    "name": "Stapler - Variant 6",
+    "price": 479,
+    "stock": 41
+  },
+  {
+    "id": 360,
+    "sku": "SKU-360",
+    "name": "Document Folder - Variant 6",
+    "price": 4509,
+    "stock": 72
+  },
+  {
+    "id": 361,
+    "sku": "SKU-361",
+    "name": "Notebook - Variant 7",
+    "price": 1809,
+    "stock": 40
+  },
+  {
+    "id": 362,
+    "sku": "SKU-362",
+    "name": "Ball Pen Set - Variant 7",
+    "price": 539,
+    "stock": 51
+  },
+  {
+    "id": 363,
+    "sku": "SKU-363",
+    "name": "Marker Set - Variant 7",
+    "price": 3609,
+    "stock": 71
+  },
+  {
+    "id": 364,
+    "sku": "SKU-364",
+    "name": "Desk Organizer - Variant 7",
+    "price": 299,
+    "stock": 46
+  },
+  {
+    "id": 365,
+    "sku": "SKU-365",
+    "name": "Planner - Variant 7",
+    "price": 1879,
+    "stock": 14
+  },
+  {
+    "id": 366,
+    "sku": "SKU-366",
+    "name": "Sketchbook - Variant 7",
+    "price": 2169,
+    "stock": 8
+  },
+  {
+    "id": 367,
+    "sku": "SKU-367",
+    "name": "Pencil Box - Variant 7",
+    "price": 3519,
+    "stock": 43
+  },
+  {
+    "id": 368,
+    "sku": "SKU-368",
+    "name": "Sticky Notes - Variant 7",
+    "price": 2249,
+    "stock": 135
+  },
+  {
+    "id": 369,
+    "sku": "SKU-369",
+    "name": "Stapler - Variant 7",
+    "price": 3789,
+    "stock": 11
+  },
+  {
+    "id": 370,
+    "sku": "SKU-370",
+    "name": "Document Folder - Variant 7",
+    "price": 4619,
+    "stock": 139
+  },
+  {
+    "id": 371,
+    "sku": "SKU-371",
+    "name": "Notebook - Variant 8",
+    "price": 1139,
+    "stock": 33
+  },
+  {
+    "id": 372,
+    "sku": "SKU-372",
+    "name": "Ball Pen Set - Variant 8",
+    "price": 1089,
+    "stock": 123
+  },
+  {
+    "id": 373,
+    "sku": "SKU-373",
+    "name": "Marker Set - Variant 8",
+    "price": 529,
+    "stock": 99
+  },
+  {
+    "id": 374,
+    "sku": "SKU-374",
+    "name": "Desk Organizer - Variant 8",
+    "price": 869,
+    "stock": 108
+  },
+  {
+    "id": 375,
+    "sku": "SKU-375",
+    "name": "Planner - Variant 8",
+    "price": 999,
+    "stock": 97
+  },
+  {
+    "id": 376,
+    "sku": "SKU-376",
+    "name": "Sketchbook - Variant 8",
+    "price": 4419,
+    "stock": 134
+  },
+  {
+    "id": 377,
+    "sku": "SKU-377",
+    "name": "Pencil Box - Variant 8",
+    "price": 3229,
+    "stock": 84
+  },
+  {
+    "id": 378,
+    "sku": "SKU-378",
+    "name": "Sticky Notes - Variant 8",
+    "price": 4209,
+    "stock": 128
+  },
+  {
+    "id": 379,
+    "sku": "SKU-379",
+    "name": "Stapler - Variant 8",
+    "price": 4509,
+    "stock": 20
+  },
+  {
+    "id": 380,
+    "sku": "SKU-380",
+    "name": "Document Folder - Variant 8",
+    "price": 4009,
+    "stock": 25
+  },
+  {
+    "id": 381,
+    "sku": "SKU-381",
+    "name": "Notebook - Variant 9",
+    "price": 2729,
+    "stock": 7
+  },
+  {
+    "id": 382,
+    "sku": "SKU-382",
+    "name": "Ball Pen Set - Variant 9",
+    "price": 2189,
+    "stock": 38
+  },
+  {
+    "id": 383,
+    "sku": "SKU-383",
+    "name": "Marker Set - Variant 9",
+    "price": 2839,
+    "stock": 117
+  },
+  {
+    "id": 384,
+    "sku": "SKU-384",
+    "name": "Desk Organizer - Variant 9",
+    "price": 3499,
+    "stock": 40
+  },
+  {
+    "id": 385,
+    "sku": "SKU-385",
+    "name": "Planner - Variant 9",
+    "price": 3559,
+    "stock": 65
+  },
+  {
+    "id": 386,
+    "sku": "SKU-386",
+    "name": "Sketchbook - Variant 9",
+    "price": 2789,
+    "stock": 144
+  },
+  {
+    "id": 387,
+    "sku": "SKU-387",
+    "name": "Pencil Box - Variant 9",
+    "price": 2909,
+    "stock": 116
+  },
+  {
+    "id": 388,
+    "sku": "SKU-388",
+    "name": "Sticky Notes - Variant 9",
+    "price": 3719,
+    "stock": 31
+  },
+  {
+    "id": 389,
+    "sku": "SKU-389",
+    "name": "Stapler - Variant 9",
+    "price": 1029,
+    "stock": 27
+  },
+  {
+    "id": 390,
+    "sku": "SKU-390",
+    "name": "Document Folder - Variant 9",
+    "price": 3519,
+    "stock": 115
+  },
+  {
+    "id": 391,
+    "sku": "SKU-391",
+    "name": "Notebook - Variant 10",
+    "price": 1029,
+    "stock": 51
+  },
+  {
+    "id": 392,
+    "sku": "SKU-392",
+    "name": "Ball Pen Set - Variant 10",
+    "price": 3689,
+    "stock": 57
+  },
+  {
+    "id": 393,
+    "sku": "SKU-393",
+    "name": "Marker Set - Variant 10",
+    "price": 379,
+    "stock": 133
+  },
+  {
+    "id": 394,
+    "sku": "SKU-394",
+    "name": "Desk Organizer - Variant 10",
+    "price": 4789,
+    "stock": 1
+  },
+  {
+    "id": 395,
+    "sku": "SKU-395",
+    "name": "Planner - Variant 10",
+    "price": 759,
+    "stock": 79
+  },
+  {
+    "id": 396,
+    "sku": "SKU-396",
+    "name": "Sketchbook - Variant 10",
+    "price": 1139,
+    "stock": 85
+  },
+  {
+    "id": 397,
+    "sku": "SKU-397",
+    "name": "Pencil Box - Variant 10",
+    "price": 1309,
+    "stock": 123
+  },
+  {
+    "id": 398,
+    "sku": "SKU-398",
+    "name": "Sticky Notes - Variant 10",
+    "price": 519,
+    "stock": 31
+  },
+  {
+    "id": 399,
+    "sku": "SKU-399",
+    "name": "Stapler - Variant 10",
+    "price": 339,
+    "stock": 54
+  },
+  {
+    "id": 400,
+    "sku": "SKU-400",
+    "name": "Document Folder - Variant 10",
+    "price": 3229,
+    "stock": 63
+  },
+  {
+    "id": 401,
+    "sku": "SKU-401",
+    "name": "Yoga Mat",
+    "price": 2629,
+    "stock": 142
+  },
+  {
+    "id": 402,
+    "sku": "SKU-402",
+    "name": "Skipping Rope",
+    "price": 2389,
+    "stock": 28
+  },
+  {
+    "id": 403,
+    "sku": "SKU-403",
+    "name": "Resistance Bands",
+    "price": 4929,
+    "stock": 92
+  },
+  {
+    "id": 404,
+    "sku": "SKU-404",
+    "name": "Dumbbell Set",
+    "price": 4019,
+    "stock": 16
+  },
+  {
+    "id": 405,
+    "sku": "SKU-405",
+    "name": "Gym Gloves",
+    "price": 1339,
+    "stock": 81
+  },
+  {
+    "id": 406,
+    "sku": "SKU-406",
+    "name": "Football",
+    "price": 1599,
+    "stock": 45
+  },
+  {
+    "id": 407,
+    "sku": "SKU-407",
+    "name": "Cricket Bat",
+    "price": 359,
+    "stock": 113
+  },
+  {
+    "id": 408,
+    "sku": "SKU-408",
+    "name": "Badminton Racket",
+    "price": 4499,
+    "stock": 46
+  },
+  {
+    "id": 409,
+    "sku": "SKU-409",
+    "name": "Sports Bottle",
+    "price": 4889,
+    "stock": 70
+  },
+  {
+    "id": 410,
+    "sku": "SKU-410",
+    "name": "Cycling Helmet",
+    "price": 3169,
+    "stock": 19
+  },
+  {
+    "id": 411,
+    "sku": "SKU-411",
+    "name": "Yoga Mat - Variant 2",
+    "price": 4189,
+    "stock": 2
+  },
+  {
+    "id": 412,
+    "sku": "SKU-412",
+    "name": "Skipping Rope - Variant 2",
+    "price": 4419,
+    "stock": 9
+  },
+  {
+    "id": 413,
+    "sku": "SKU-413",
+    "name": "Resistance Bands - Variant 2",
+    "price": 709,
+    "stock": 17
+  },
+  {
+    "id": 414,
+    "sku": "SKU-414",
+    "name": "Dumbbell Set - Variant 2",
+    "price": 469,
+    "stock": 35
+  },
+  {
+    "id": 415,
+    "sku": "SKU-415",
+    "name": "Gym Gloves - Variant 2",
+    "price": 3309,
+    "stock": 101
+  },
+  {
+    "id": 416,
+    "sku": "SKU-416",
+    "name": "Football - Variant 2",
+    "price": 4759,
+    "stock": 72
+  },
+  {
+    "id": 417,
+    "sku": "SKU-417",
+    "name": "Cricket Bat - Variant 2",
+    "price": 3339,
+    "stock": 13
+  },
+  {
+    "id": 418,
+    "sku": "SKU-418",
+    "name": "Badminton Racket - Variant 2",
+    "price": 3299,
+    "stock": 15
+  },
+  {
+    "id": 419,
+    "sku": "SKU-419",
+    "name": "Sports Bottle - Variant 2",
+    "price": 4679,
+    "stock": 32
+  },
+  {
+    "id": 420,
+    "sku": "SKU-420",
+    "name": "Cycling Helmet - Variant 2",
+    "price": 3419,
+    "stock": 142
+  },
+  {
+    "id": 421,
+    "sku": "SKU-421",
+    "name": "Yoga Mat - Variant 3",
+    "price": 659,
+    "stock": 127
+  },
+  {
+    "id": 422,
+    "sku": "SKU-422",
+    "name": "Skipping Rope - Variant 3",
+    "price": 2329,
+    "stock": 69
+  },
+  {
+    "id": 423,
+    "sku": "SKU-423",
+    "name": "Resistance Bands - Variant 3",
+    "price": 4019,
+    "stock": 28
+  },
+  {
+    "id": 424,
+    "sku": "SKU-424",
+    "name": "Dumbbell Set - Variant 3",
+    "price": 4069,
+    "stock": 125
+  },
+  {
+    "id": 425,
+    "sku": "SKU-425",
+    "name": "Gym Gloves - Variant 3",
+    "price": 1779,
+    "stock": 39
+  },
+  {
+    "id": 426,
+    "sku": "SKU-426",
+    "name": "Football - Variant 3",
+    "price": 3769,
+    "stock": 87
+  },
+  {
+    "id": 427,
+    "sku": "SKU-427",
+    "name": "Cricket Bat - Variant 3",
+    "price": 4259,
+    "stock": 112
+  },
+  {
+    "id": 428,
+    "sku": "SKU-428",
+    "name": "Badminton Racket - Variant 3",
+    "price": 3049,
+    "stock": 60
+  },
+  {
+    "id": 429,
+    "sku": "SKU-429",
+    "name": "Sports Bottle - Variant 3",
+    "price": 1739,
+    "stock": 145
+  },
+  {
+    "id": 430,
+    "sku": "SKU-430",
+    "name": "Cycling Helmet - Variant 3",
+    "price": 849,
+    "stock": 46
+  },
+  {
+    "id": 431,
+    "sku": "SKU-431",
+    "name": "Yoga Mat - Variant 4",
+    "price": 3299,
+    "stock": 113
+  },
+  {
+    "id": 432,
+    "sku": "SKU-432",
+    "name": "Skipping Rope - Variant 4",
+    "price": 2269,
+    "stock": 64
+  },
+  {
+    "id": 433,
+    "sku": "SKU-433",
+    "name": "Resistance Bands - Variant 4",
+    "price": 3489,
+    "stock": 9
+  },
+  {
+    "id": 434,
+    "sku": "SKU-434",
+    "name": "Dumbbell Set - Variant 4",
+    "price": 2899,
+    "stock": 58
+  },
+  {
+    "id": 435,
+    "sku": "SKU-435",
+    "name": "Gym Gloves - Variant 4",
+    "price": 1099,
+    "stock": 9
+  },
+  {
+    "id": 436,
+    "sku": "SKU-436",
+    "name": "Football - Variant 4",
+    "price": 1029,
+    "stock": 114
+  },
+  {
+    "id": 437,
+    "sku": "SKU-437",
+    "name": "Cricket Bat - Variant 4",
+    "price": 2549,
+    "stock": 83
+  },
+  {
+    "id": 438,
+    "sku": "SKU-438",
+    "name": "Badminton Racket - Variant 4",
+    "price": 2939,
+    "stock": 139
+  },
+  {
+    "id": 439,
+    "sku": "SKU-439",
+    "name": "Sports Bottle - Variant 4",
+    "price": 1579,
+    "stock": 28
+  },
+  {
+    "id": 440,
+    "sku": "SKU-440",
+    "name": "Cycling Helmet - Variant 4",
+    "price": 4249,
+    "stock": 117
+  },
+  {
+    "id": 441,
+    "sku": "SKU-441",
+    "name": "Yoga Mat - Variant 5",
+    "price": 1529,
+    "stock": 90
+  },
+  {
+    "id": 442,
+    "sku": "SKU-442",
+    "name": "Skipping Rope - Variant 5",
+    "price": 1509,
+    "stock": 64
+  },
+  {
+    "id": 443,
+    "sku": "SKU-443",
+    "name": "Resistance Bands - Variant 5",
+    "price": 2249,
+    "stock": 62
+  },
+  {
+    "id": 444,
+    "sku": "SKU-444",
+    "name": "Dumbbell Set - Variant 5",
+    "price": 2209,
+    "stock": 87
+  },
+  {
+    "id": 445,
+    "sku": "SKU-445",
+    "name": "Gym Gloves - Variant 5",
+    "price": 1149,
+    "stock": 86
+  },
+  {
+    "id": 446,
+    "sku": "SKU-446",
+    "name": "Football - Variant 5",
+    "price": 4859,
+    "stock": 4
+  },
+  {
+    "id": 447,
+    "sku": "SKU-447",
+    "name": "Cricket Bat - Variant 5",
+    "price": 4949,
+    "stock": 134
+  },
+  {
+    "id": 448,
+    "sku": "SKU-448",
+    "name": "Badminton Racket - Variant 5",
+    "price": 1019,
+    "stock": 81
+  },
+  {
+    "id": 449,
+    "sku": "SKU-449",
+    "name": "Sports Bottle - Variant 5",
+    "price": 1279,
+    "stock": 26
+  },
+  {
+    "id": 450,
+    "sku": "SKU-450",
+    "name": "Cycling Helmet - Variant 5",
+    "price": 2179,
+    "stock": 134
+  },
+  {
+    "id": 451,
+    "sku": "SKU-451",
+    "name": "Yoga Mat - Variant 6",
+    "price": 3639,
+    "stock": 150
+  },
+  {
+    "id": 452,
+    "sku": "SKU-452",
+    "name": "Skipping Rope - Variant 6",
+    "price": 2659,
+    "stock": 126
+  },
+  {
+    "id": 453,
+    "sku": "SKU-453",
+    "name": "Resistance Bands - Variant 6",
+    "price": 1009,
+    "stock": 85
+  },
+  {
+    "id": 454,
+    "sku": "SKU-454",
+    "name": "Dumbbell Set - Variant 6",
+    "price": 1379,
+    "stock": 60
+  },
+  {
+    "id": 455,
+    "sku": "SKU-455",
+    "name": "Gym Gloves - Variant 6",
+    "price": 4019,
+    "stock": 134
+  },
+  {
+    "id": 456,
+    "sku": "SKU-456",
+    "name": "Football - Variant 6",
+    "price": 279,
+    "stock": 5
+  },
+  {
+    "id": 457,
+    "sku": "SKU-457",
+    "name": "Cricket Bat - Variant 6",
+    "price": 4949,
+    "stock": 93
+  },
+  {
+    "id": 458,
+    "sku": "SKU-458",
+    "name": "Badminton Racket - Variant 6",
+    "price": 4829,
+    "stock": 55
+  },
+  {
+    "id": 459,
+    "sku": "SKU-459",
+    "name": "Sports Bottle - Variant 6",
+    "price": 2259,
+    "stock": 132
+  },
+  {
+    "id": 460,
+    "sku": "SKU-460",
+    "name": "Cycling Helmet - Variant 6",
+    "price": 3739,
+    "stock": 27
+  },
+  {
+    "id": 461,
+    "sku": "SKU-461",
+    "name": "Yoga Mat - Variant 7",
+    "price": 1379,
+    "stock": 45
+  },
+  {
+    "id": 462,
+    "sku": "SKU-462",
+    "name": "Skipping Rope - Variant 7",
+    "price": 2459,
+    "stock": 2
+  },
+  {
+    "id": 463,
+    "sku": "SKU-463",
+    "name": "Resistance Bands - Variant 7",
+    "price": 3839,
+    "stock": 71
+  },
+  {
+    "id": 464,
+    "sku": "SKU-464",
+    "name": "Dumbbell Set - Variant 7",
+    "price": 809,
+    "stock": 137
+  },
+  {
+    "id": 465,
+    "sku": "SKU-465",
+    "name": "Gym Gloves - Variant 7",
+    "price": 2119,
+    "stock": 144
+  },
+  {
+    "id": 466,
+    "sku": "SKU-466",
+    "name": "Football - Variant 7",
+    "price": 3599,
+    "stock": 73
+  },
+  {
+    "id": 467,
+    "sku": "SKU-467",
+    "name": "Cricket Bat - Variant 7",
+    "price": 4919,
+    "stock": 137
+  },
+  {
+    "id": 468,
+    "sku": "SKU-468",
+    "name": "Badminton Racket - Variant 7",
+    "price": 429,
+    "stock": 140
+  },
+  {
+    "id": 469,
+    "sku": "SKU-469",
+    "name": "Sports Bottle - Variant 7",
+    "price": 639,
+    "stock": 73
+  },
+  {
+    "id": 470,
+    "sku": "SKU-470",
+    "name": "Cycling Helmet - Variant 7",
+    "price": 3759,
+    "stock": 34
+  },
+  {
+    "id": 471,
+    "sku": "SKU-471",
+    "name": "Yoga Mat - Variant 8",
+    "price": 3029,
+    "stock": 141
+  },
+  {
+    "id": 472,
+    "sku": "SKU-472",
+    "name": "Skipping Rope - Variant 8",
+    "price": 3779,
+    "stock": 1
+  },
+  {
+    "id": 473,
+    "sku": "SKU-473",
+    "name": "Resistance Bands - Variant 8",
+    "price": 1019,
+    "stock": 127
+  },
+  {
+    "id": 474,
+    "sku": "SKU-474",
+    "name": "Dumbbell Set - Variant 8",
+    "price": 499,
+    "stock": 63
+  },
+  {
+    "id": 475,
+    "sku": "SKU-475",
+    "name": "Gym Gloves - Variant 8",
+    "price": 179,
+    "stock": 92
+  },
+  {
+    "id": 476,
+    "sku": "SKU-476",
+    "name": "Football - Variant 8",
+    "price": 1449,
+    "stock": 67
+  },
+  {
+    "id": 477,
+    "sku": "SKU-477",
+    "name": "Cricket Bat - Variant 8",
+    "price": 4119,
+    "stock": 126
+  },
+  {
+    "id": 478,
+    "sku": "SKU-478",
+    "name": "Badminton Racket - Variant 8",
+    "price": 439,
+    "stock": 57
+  },
+  {
+    "id": 479,
+    "sku": "SKU-479",
+    "name": "Sports Bottle - Variant 8",
+    "price": 2609,
+    "stock": 118
+  },
+  {
+    "id": 480,
+    "sku": "SKU-480",
+    "name": "Cycling Helmet - Variant 8",
+    "price": 4859,
+    "stock": 105
+  },
+  {
+    "id": 481,
+    "sku": "SKU-481",
+    "name": "Yoga Mat - Variant 9",
+    "price": 859,
+    "stock": 50
+  },
+  {
+    "id": 482,
+    "sku": "SKU-482",
+    "name": "Skipping Rope - Variant 9",
+    "price": 4989,
+    "stock": 70
+  },
+  {
+    "id": 483,
+    "sku": "SKU-483",
+    "name": "Resistance Bands - Variant 9",
+    "price": 2889,
+    "stock": 148
+  },
+  {
+    "id": 484,
+    "sku": "SKU-484",
+    "name": "Dumbbell Set - Variant 9",
+    "price": 2189,
+    "stock": 143
+  },
+  {
+    "id": 485,
+    "sku": "SKU-485",
+    "name": "Gym Gloves - Variant 9",
+    "price": 3369,
+    "stock": 87
+  },
+  {
+    "id": 486,
+    "sku": "SKU-486",
+    "name": "Football - Variant 9",
+    "price": 3619,
+    "stock": 45
+  },
+  {
+    "id": 487,
+    "sku": "SKU-487",
+    "name": "Cricket Bat - Variant 9",
+    "price": 2199,
+    "stock": 124
+  },
+  {
+    "id": 488,
+    "sku": "SKU-488",
+    "name": "Badminton Racket - Variant 9",
+    "price": 3539,
+    "stock": 29
+  },
+  {
+    "id": 489,
+    "sku": "SKU-489",
+    "name": "Sports Bottle - Variant 9",
+    "price": 1349,
+    "stock": 93
+  },
+  {
+    "id": 490,
+    "sku": "SKU-490",
+    "name": "Cycling Helmet - Variant 9",
+    "price": 4529,
+    "stock": 96
+  },
+  {
+    "id": 491,
+    "sku": "SKU-491",
+    "name": "Yoga Mat - Variant 10",
+    "price": 2699,
+    "stock": 119
+  },
+  {
+    "id": 492,
+    "sku": "SKU-492",
+    "name": "Skipping Rope - Variant 10",
+    "price": 4239,
+    "stock": 24
+  },
+  {
+    "id": 493,
+    "sku": "SKU-493",
+    "name": "Resistance Bands - Variant 10",
+    "price": 229,
+    "stock": 70
+  },
+  {
+    "id": 494,
+    "sku": "SKU-494",
+    "name": "Dumbbell Set - Variant 10",
+    "price": 2309,
+    "stock": 122
+  },
+  {
+    "id": 495,
+    "sku": "SKU-495",
+    "name": "Gym Gloves - Variant 10",
+    "price": 1719,
+    "stock": 94
+  },
+  {
+    "id": 496,
+    "sku": "SKU-496",
+    "name": "Football - Variant 10",
+    "price": 3669,
+    "stock": 148
+  },
+  {
+    "id": 497,
+    "sku": "SKU-497",
+    "name": "Cricket Bat - Variant 10",
+    "price": 2599,
+    "stock": 45
+  },
+  {
+    "id": 498,
+    "sku": "SKU-498",
+    "name": "Badminton Racket - Variant 10",
+    "price": 4099,
+    "stock": 82
+  },
+  {
+    "id": 499,
+    "sku": "SKU-499",
+    "name": "Sports Bottle - Variant 10",
+    "price": 769,
+    "stock": 31
+  },
+  {
+    "id": 500,
+    "sku": "SKU-500",
+    "name": "Cycling Helmet - Variant 10",
+    "price": 1669,
+    "stock": 38
+  },
+  {
+    "id": 501,
+    "sku": "SKU-501",
+    "name": "Face Wash",
+    "price": 3239,
+    "stock": 143
+  },
+  {
+    "id": 502,
+    "sku": "SKU-502",
+    "name": "Shampoo",
+    "price": 2959,
+    "stock": 140
+  },
+  {
+    "id": 503,
+    "sku": "SKU-503",
+    "name": "Conditioner",
+    "price": 2889,
+    "stock": 107
+  },
+  {
+    "id": 504,
+    "sku": "SKU-504",
+    "name": "Body Lotion",
+    "price": 3919,
+    "stock": 121
+  },
+  {
+    "id": 505,
+    "sku": "SKU-505",
+    "name": "Sunscreen",
+    "price": 1389,
+    "stock": 78
+  },
+  {
+    "id": 506,
+    "sku": "SKU-506",
+    "name": "Hair Oil",
+    "price": 4629,
+    "stock": 132
+  },
+  {
+    "id": 507,
+    "sku": "SKU-507",
+    "name": "Comb Set",
+    "price": 4419,
+    "stock": 30
+  },
+  {
+    "id": 508,
+    "sku": "SKU-508",
+    "name": "Makeup Brush Set",
+    "price": 2879,
+    "stock": 11
+  },
+  {
+    "id": 509,
+    "sku": "SKU-509",
+    "name": "Hand Cream",
+    "price": 2519,
+    "stock": 15
+  },
+  {
+    "id": 510,
+    "sku": "SKU-510",
+    "name": "Face Moisturizer",
+    "price": 1289,
+    "stock": 95
+  },
+  {
+    "id": 511,
+    "sku": "SKU-511",
+    "name": "Face Wash - Variant 2",
+    "price": 1759,
+    "stock": 57
+  },
+  {
+    "id": 512,
+    "sku": "SKU-512",
+    "name": "Shampoo - Variant 2",
+    "price": 3939,
+    "stock": 116
+  },
+  {
+    "id": 513,
+    "sku": "SKU-513",
+    "name": "Conditioner - Variant 2",
+    "price": 1399,
+    "stock": 68
+  },
+  {
+    "id": 514,
+    "sku": "SKU-514",
+    "name": "Body Lotion - Variant 2",
+    "price": 1739,
+    "stock": 115
+  },
+  {
+    "id": 515,
+    "sku": "SKU-515",
+    "name": "Sunscreen - Variant 2",
+    "price": 2009,
+    "stock": 139
+  },
+  {
+    "id": 516,
+    "sku": "SKU-516",
+    "name": "Hair Oil - Variant 2",
+    "price": 4369,
+    "stock": 118
+  },
+  {
+    "id": 517,
+    "sku": "SKU-517",
+    "name": "Comb Set - Variant 2",
+    "price": 4309,
+    "stock": 14
+  },
+  {
+    "id": 518,
+    "sku": "SKU-518",
+    "name": "Makeup Brush Set - Variant 2",
+    "price": 2739,
+    "stock": 93
+  },
+  {
+    "id": 519,
+    "sku": "SKU-519",
+    "name": "Hand Cream - Variant 2",
+    "price": 2819,
+    "stock": 145
+  },
+  {
+    "id": 520,
+    "sku": "SKU-520",
+    "name": "Face Moisturizer - Variant 2",
+    "price": 2019,
+    "stock": 39
+  },
+  {
+    "id": 521,
+    "sku": "SKU-521",
+    "name": "Face Wash - Variant 3",
+    "price": 2259,
+    "stock": 72
+  },
+  {
+    "id": 522,
+    "sku": "SKU-522",
+    "name": "Shampoo - Variant 3",
+    "price": 1969,
+    "stock": 42
+  },
+  {
+    "id": 523,
+    "sku": "SKU-523",
+    "name": "Conditioner - Variant 3",
+    "price": 3069,
+    "stock": 131
+  },
+  {
+    "id": 524,
+    "sku": "SKU-524",
+    "name": "Body Lotion - Variant 3",
+    "price": 3389,
+    "stock": 100
+  },
+  {
+    "id": 525,
+    "sku": "SKU-525",
+    "name": "Sunscreen - Variant 3",
+    "price": 2629,
+    "stock": 81
+  },
+  {
+    "id": 526,
+    "sku": "SKU-526",
+    "name": "Hair Oil - Variant 3",
+    "price": 2569,
+    "stock": 130
+  },
+  {
+    "id": 527,
+    "sku": "SKU-527",
+    "name": "Comb Set - Variant 3",
+    "price": 3949,
+    "stock": 135
+  },
+  {
+    "id": 528,
+    "sku": "SKU-528",
+    "name": "Makeup Brush Set - Variant 3",
+    "price": 2159,
+    "stock": 20
+  },
+  {
+    "id": 529,
+    "sku": "SKU-529",
+    "name": "Hand Cream - Variant 3",
+    "price": 4839,
+    "stock": 29
+  },
+  {
+    "id": 530,
+    "sku": "SKU-530",
+    "name": "Face Moisturizer - Variant 3",
+    "price": 129,
+    "stock": 18
+  },
+  {
+    "id": 531,
+    "sku": "SKU-531",
+    "name": "Face Wash - Variant 4",
+    "price": 4759,
+    "stock": 24
+  },
+  {
+    "id": 532,
+    "sku": "SKU-532",
+    "name": "Shampoo - Variant 4",
+    "price": 1239,
+    "stock": 123
+  },
+  {
+    "id": 533,
+    "sku": "SKU-533",
+    "name": "Conditioner - Variant 4",
+    "price": 1229,
+    "stock": 83
+  },
+  {
+    "id": 534,
+    "sku": "SKU-534",
+    "name": "Body Lotion - Variant 4",
+    "price": 4099,
+    "stock": 50
+  },
+  {
+    "id": 535,
+    "sku": "SKU-535",
+    "name": "Sunscreen - Variant 4",
+    "price": 399,
+    "stock": 1
+  },
+  {
+    "id": 536,
+    "sku": "SKU-536",
+    "name": "Hair Oil - Variant 4",
+    "price": 3899,
+    "stock": 56
+  },
+  {
+    "id": 537,
+    "sku": "SKU-537",
+    "name": "Comb Set - Variant 4",
+    "price": 389,
+    "stock": 62
+  },
+  {
+    "id": 538,
+    "sku": "SKU-538",
+    "name": "Makeup Brush Set - Variant 4",
+    "price": 3329,
+    "stock": 70
+  },
+  {
+    "id": 539,
+    "sku": "SKU-539",
+    "name": "Hand Cream - Variant 4",
+    "price": 2629,
+    "stock": 64
+  },
+  {
+    "id": 540,
+    "sku": "SKU-540",
+    "name": "Face Moisturizer - Variant 4",
+    "price": 4589,
+    "stock": 150
+  },
+  {
+    "id": 541,
+    "sku": "SKU-541",
+    "name": "Face Wash - Variant 5",
+    "price": 1399,
+    "stock": 112
+  },
+  {
+    "id": 542,
+    "sku": "SKU-542",
+    "name": "Shampoo - Variant 5",
+    "price": 469,
+    "stock": 92
+  },
+  {
+    "id": 543,
+    "sku": "SKU-543",
+    "name": "Conditioner - Variant 5",
+    "price": 269,
+    "stock": 34
+  },
+  {
+    "id": 544,
+    "sku": "SKU-544",
+    "name": "Body Lotion - Variant 5",
+    "price": 3029,
+    "stock": 136
+  },
+  {
+    "id": 545,
+    "sku": "SKU-545",
+    "name": "Sunscreen - Variant 5",
+    "price": 4079,
+    "stock": 11
+  },
+  {
+    "id": 546,
+    "sku": "SKU-546",
+    "name": "Hair Oil - Variant 5",
+    "price": 2619,
+    "stock": 37
+  },
+  {
+    "id": 547,
+    "sku": "SKU-547",
+    "name": "Comb Set - Variant 5",
+    "price": 4339,
+    "stock": 17
+  },
+  {
+    "id": 548,
+    "sku": "SKU-548",
+    "name": "Makeup Brush Set - Variant 5",
+    "price": 4389,
+    "stock": 105
+  },
+  {
+    "id": 549,
+    "sku": "SKU-549",
+    "name": "Hand Cream - Variant 5",
+    "price": 2549,
+    "stock": 103
+  },
+  {
+    "id": 550,
+    "sku": "SKU-550",
+    "name": "Face Moisturizer - Variant 5",
+    "price": 3629,
+    "stock": 34
+  },
+  {
+    "id": 551,
+    "sku": "SKU-551",
+    "name": "Face Wash - Variant 6",
+    "price": 3289,
+    "stock": 135
+  },
+  {
+    "id": 552,
+    "sku": "SKU-552",
+    "name": "Shampoo - Variant 6",
+    "price": 329,
+    "stock": 52
+  },
+  {
+    "id": 553,
+    "sku": "SKU-553",
+    "name": "Conditioner - Variant 6",
+    "price": 3219,
+    "stock": 43
+  },
+  {
+    "id": 554,
+    "sku": "SKU-554",
+    "name": "Body Lotion - Variant 6",
+    "price": 689,
+    "stock": 40
+  },
+  {
+    "id": 555,
+    "sku": "SKU-555",
+    "name": "Sunscreen - Variant 6",
+    "price": 2859,
+    "stock": 78
+  },
+  {
+    "id": 556,
+    "sku": "SKU-556",
+    "name": "Hair Oil - Variant 6",
+    "price": 2659,
+    "stock": 140
+  },
+  {
+    "id": 557,
+    "sku": "SKU-557",
+    "name": "Comb Set - Variant 6",
+    "price": 1109,
+    "stock": 75
+  },
+  {
+    "id": 558,
+    "sku": "SKU-558",
+    "name": "Makeup Brush Set - Variant 6",
+    "price": 2239,
+    "stock": 59
+  },
+  {
+    "id": 559,
+    "sku": "SKU-559",
+    "name": "Hand Cream - Variant 6",
+    "price": 989,
+    "stock": 17
+  },
+  {
+    "id": 560,
+    "sku": "SKU-560",
+    "name": "Face Moisturizer - Variant 6",
+    "price": 2199,
+    "stock": 56
+  },
+  {
+    "id": 561,
+    "sku": "SKU-561",
+    "name": "Face Wash - Variant 7",
+    "price": 3239,
+    "stock": 127
+  },
+  {
+    "id": 562,
+    "sku": "SKU-562",
+    "name": "Shampoo - Variant 7",
+    "price": 4949,
+    "stock": 38
+  },
+  {
+    "id": 563,
+    "sku": "SKU-563",
+    "name": "Conditioner - Variant 7",
+    "price": 2549,
+    "stock": 116
+  },
+  {
+    "id": 564,
+    "sku": "SKU-564",
+    "name": "Body Lotion - Variant 7",
+    "price": 4589,
+    "stock": 94
+  },
+  {
+    "id": 565,
+    "sku": "SKU-565",
+    "name": "Sunscreen - Variant 7",
+    "price": 1729,
+    "stock": 76
+  },
+  {
+    "id": 566,
+    "sku": "SKU-566",
+    "name": "Hair Oil - Variant 7",
+    "price": 2909,
+    "stock": 42
+  },
+  {
+    "id": 567,
+    "sku": "SKU-567",
+    "name": "Comb Set - Variant 7",
+    "price": 3389,
+    "stock": 71
+  },
+  {
+    "id": 568,
+    "sku": "SKU-568",
+    "name": "Makeup Brush Set - Variant 7",
+    "price": 1859,
+    "stock": 69
+  },
+  {
+    "id": 569,
+    "sku": "SKU-569",
+    "name": "Hand Cream - Variant 7",
+    "price": 3319,
+    "stock": 124
+  },
+  {
+    "id": 570,
+    "sku": "SKU-570",
+    "name": "Face Moisturizer - Variant 7",
+    "price": 2739,
+    "stock": 66
+  },
+  {
+    "id": 571,
+    "sku": "SKU-571",
+    "name": "Face Wash - Variant 8",
+    "price": 2669,
+    "stock": 50
+  },
+  {
+    "id": 572,
+    "sku": "SKU-572",
+    "name": "Shampoo - Variant 8",
+    "price": 4969,
+    "stock": 136
+  },
+  {
+    "id": 573,
+    "sku": "SKU-573",
+    "name": "Conditioner - Variant 8",
+    "price": 2569,
+    "stock": 49
+  },
+  {
+    "id": 574,
+    "sku": "SKU-574",
+    "name": "Body Lotion - Variant 8",
+    "price": 2229,
+    "stock": 13
+  },
+  {
+    "id": 575,
+    "sku": "SKU-575",
+    "name": "Sunscreen - Variant 8",
+    "price": 2199,
+    "stock": 18
+  },
+  {
+    "id": 576,
+    "sku": "SKU-576",
+    "name": "Hair Oil - Variant 8",
+    "price": 2379,
+    "stock": 20
+  },
+  {
+    "id": 577,
+    "sku": "SKU-577",
+    "name": "Comb Set - Variant 8",
+    "price": 139,
+    "stock": 94
+  },
+  {
+    "id": 578,
+    "sku": "SKU-578",
+    "name": "Makeup Brush Set - Variant 8",
+    "price": 4299,
+    "stock": 114
+  },
+  {
+    "id": 579,
+    "sku": "SKU-579",
+    "name": "Hand Cream - Variant 8",
+    "price": 1809,
+    "stock": 103
+  },
+  {
+    "id": 580,
+    "sku": "SKU-580",
+    "name": "Face Moisturizer - Variant 8",
+    "price": 1239,
+    "stock": 71
+  },
+  {
+    "id": 581,
+    "sku": "SKU-581",
+    "name": "Face Wash - Variant 9",
+    "price": 229,
+    "stock": 73
+  },
+  {
+    "id": 582,
+    "sku": "SKU-582",
+    "name": "Shampoo - Variant 9",
+    "price": 1259,
+    "stock": 4
+  },
+  {
+    "id": 583,
+    "sku": "SKU-583",
+    "name": "Conditioner - Variant 9",
+    "price": 3219,
+    "stock": 87
+  },
+  {
+    "id": 584,
+    "sku": "SKU-584",
+    "name": "Body Lotion - Variant 9",
+    "price": 1129,
+    "stock": 54
+  },
+  {
+    "id": 585,
+    "sku": "SKU-585",
+    "name": "Sunscreen - Variant 9",
+    "price": 4209,
+    "stock": 126
+  },
+  {
+    "id": 586,
+    "sku": "SKU-586",
+    "name": "Hair Oil - Variant 9",
+    "price": 3139,
+    "stock": 147
+  },
+  {
+    "id": 587,
+    "sku": "SKU-587",
+    "name": "Comb Set - Variant 9",
+    "price": 3319,
+    "stock": 56
+  },
+  {
+    "id": 588,
+    "sku": "SKU-588",
+    "name": "Makeup Brush Set - Variant 9",
+    "price": 2729,
+    "stock": 17
+  },
+  {
+    "id": 589,
+    "sku": "SKU-589",
+    "name": "Hand Cream - Variant 9",
+    "price": 4709,
+    "stock": 74
+  },
+  {
+    "id": 590,
+    "sku": "SKU-590",
+    "name": "Face Moisturizer - Variant 9",
+    "price": 2659,
+    "stock": 90
+  },
+  {
+    "id": 591,
+    "sku": "SKU-591",
+    "name": "Face Wash - Variant 10",
+    "price": 2539,
+    "stock": 48
+  },
+  {
+    "id": 592,
+    "sku": "SKU-592",
+    "name": "Shampoo - Variant 10",
+    "price": 3459,
+    "stock": 41
+  },
+  {
+    "id": 593,
+    "sku": "SKU-593",
+    "name": "Conditioner - Variant 10",
+    "price": 989,
+    "stock": 33
+  },
+  {
+    "id": 594,
+    "sku": "SKU-594",
+    "name": "Body Lotion - Variant 10",
+    "price": 339,
+    "stock": 93
+  },
+  {
+    "id": 595,
+    "sku": "SKU-595",
+    "name": "Sunscreen - Variant 10",
+    "price": 329,
+    "stock": 128
+  },
+  {
+    "id": 596,
+    "sku": "SKU-596",
+    "name": "Hair Oil - Variant 10",
+    "price": 1899,
+    "stock": 83
+  },
+  {
+    "id": 597,
+    "sku": "SKU-597",
+    "name": "Comb Set - Variant 10",
+    "price": 1949,
+    "stock": 31
+  },
+  {
+    "id": 598,
+    "sku": "SKU-598",
+    "name": "Makeup Brush Set - Variant 10",
+    "price": 589,
+    "stock": 36
+  },
+  {
+    "id": 599,
+    "sku": "SKU-599",
+    "name": "Hand Cream - Variant 10",
+    "price": 1949,
+    "stock": 149
+  },
+  {
+    "id": 600,
+    "sku": "SKU-600",
+    "name": "Face Moisturizer - Variant 10",
+    "price": 4659,
+    "stock": 32
+  },
+  {
+    "id": 601,
+    "sku": "SKU-601",
+    "name": "Building Blocks",
+    "price": 1219,
+    "stock": 131
+  },
+  {
+    "id": 602,
+    "sku": "SKU-602",
+    "name": "Puzzle Set",
+    "price": 3789,
+    "stock": 47
+  },
+  {
+    "id": 603,
+    "sku": "SKU-603",
+    "name": "Remote Control Car",
+    "price": 2209,
+    "stock": 110
+  },
+  {
+    "id": 604,
+    "sku": "SKU-604",
+    "name": "Board Game",
+    "price": 149,
+    "stock": 28
+  },
+  {
+    "id": 605,
+    "sku": "SKU-605",
+    "name": "Soft Toy",
+    "price": 4909,
+    "stock": 123
+  },
+  {
+    "id": 606,
+    "sku": "SKU-606",
+    "name": "Action Figure",
+    "price": 179,
+    "stock": 72
+  },
+  {
+    "id": 607,
+    "sku": "SKU-607",
+    "name": "Coloring Set",
+    "price": 1899,
+    "stock": 97
+  },
+  {
+    "id": 608,
+    "sku": "SKU-608",
+    "name": "Toy Train",
+    "price": 4189,
+    "stock": 133
+  },
+  {
+    "id": 609,
+    "sku": "SKU-609",
+    "name": "Card Game",
+    "price": 2809,
+    "stock": 144
+  },
+  {
+    "id": 610,
+    "sku": "SKU-610",
+    "name": "Water Gun",
+    "price": 3229,
+    "stock": 108
+  },
+  {
+    "id": 611,
+    "sku": "SKU-611",
+    "name": "Building Blocks - Variant 2",
+    "price": 2399,
+    "stock": 52
+  },
+  {
+    "id": 612,
+    "sku": "SKU-612",
+    "name": "Puzzle Set - Variant 2",
+    "price": 4359,
+    "stock": 116
+  },
+  {
+    "id": 613,
+    "sku": "SKU-613",
+    "name": "Remote Control Car - Variant 2",
+    "price": 4789,
+    "stock": 114
+  },
+  {
+    "id": 614,
+    "sku": "SKU-614",
+    "name": "Board Game - Variant 2",
+    "price": 3909,
+    "stock": 25
+  },
+  {
+    "id": 615,
+    "sku": "SKU-615",
+    "name": "Soft Toy - Variant 2",
+    "price": 579,
+    "stock": 146
+  },
+  {
+    "id": 616,
+    "sku": "SKU-616",
+    "name": "Action Figure - Variant 2",
+    "price": 979,
+    "stock": 114
+  },
+  {
+    "id": 617,
+    "sku": "SKU-617",
+    "name": "Coloring Set - Variant 2",
+    "price": 3669,
+    "stock": 92
+  },
+  {
+    "id": 618,
+    "sku": "SKU-618",
+    "name": "Toy Train - Variant 2",
+    "price": 4819,
+    "stock": 10
+  },
+  {
+    "id": 619,
+    "sku": "SKU-619",
+    "name": "Card Game - Variant 2",
+    "price": 1049,
+    "stock": 83
+  },
+  {
+    "id": 620,
+    "sku": "SKU-620",
+    "name": "Water Gun - Variant 2",
+    "price": 629,
+    "stock": 114
+  },
+  {
+    "id": 621,
+    "sku": "SKU-621",
+    "name": "Building Blocks - Variant 3",
+    "price": 2079,
+    "stock": 70
+  },
+  {
+    "id": 622,
+    "sku": "SKU-622",
+    "name": "Puzzle Set - Variant 3",
+    "price": 4229,
+    "stock": 26
+  },
+  {
+    "id": 623,
+    "sku": "SKU-623",
+    "name": "Remote Control Car - Variant 3",
+    "price": 3639,
+    "stock": 11
+  },
+  {
+    "id": 624,
+    "sku": "SKU-624",
+    "name": "Board Game - Variant 3",
+    "price": 249,
+    "stock": 23
+  },
+  {
+    "id": 625,
+    "sku": "SKU-625",
+    "name": "Soft Toy - Variant 3",
+    "price": 3899,
+    "stock": 34
+  },
+  {
+    "id": 626,
+    "sku": "SKU-626",
+    "name": "Action Figure - Variant 3",
+    "price": 4489,
+    "stock": 104
+  },
+  {
+    "id": 627,
+    "sku": "SKU-627",
+    "name": "Coloring Set - Variant 3",
+    "price": 4299,
+    "stock": 101
+  },
+  {
+    "id": 628,
+    "sku": "SKU-628",
+    "name": "Toy Train - Variant 3",
+    "price": 4859,
+    "stock": 16
+  },
+  {
+    "id": 629,
+    "sku": "SKU-629",
+    "name": "Card Game - Variant 3",
+    "price": 1259,
+    "stock": 20
+  },
+  {
+    "id": 630,
+    "sku": "SKU-630",
+    "name": "Water Gun - Variant 3",
+    "price": 3709,
+    "stock": 30
+  },
+  {
+    "id": 631,
+    "sku": "SKU-631",
+    "name": "Building Blocks - Variant 4",
+    "price": 1879,
+    "stock": 62
+  },
+  {
+    "id": 632,
+    "sku": "SKU-632",
+    "name": "Puzzle Set - Variant 4",
+    "price": 2219,
+    "stock": 25
+  },
+  {
+    "id": 633,
+    "sku": "SKU-633",
+    "name": "Remote Control Car - Variant 4",
+    "price": 639,
+    "stock": 85
+  },
+  {
+    "id": 634,
+    "sku": "SKU-634",
+    "name": "Board Game - Variant 4",
+    "price": 2909,
+    "stock": 87
+  },
+  {
+    "id": 635,
+    "sku": "SKU-635",
+    "name": "Soft Toy - Variant 4",
+    "price": 3869,
+    "stock": 106
+  },
+  {
+    "id": 636,
+    "sku": "SKU-636",
+    "name": "Action Figure - Variant 4",
+    "price": 1019,
+    "stock": 20
+  },
+  {
+    "id": 637,
+    "sku": "SKU-637",
+    "name": "Coloring Set - Variant 4",
+    "price": 1329,
+    "stock": 9
+  },
+  {
+    "id": 638,
+    "sku": "SKU-638",
+    "name": "Toy Train - Variant 4",
+    "price": 4139,
+    "stock": 130
+  },
+  {
+    "id": 639,
+    "sku": "SKU-639",
+    "name": "Card Game - Variant 4",
+    "price": 3699,
+    "stock": 4
+  },
+  {
+    "id": 640,
+    "sku": "SKU-640",
+    "name": "Water Gun - Variant 4",
+    "price": 2719,
+    "stock": 46
+  },
+  {
+    "id": 641,
+    "sku": "SKU-641",
+    "name": "Building Blocks - Variant 5",
+    "price": 3959,
+    "stock": 110
+  },
+  {
+    "id": 642,
+    "sku": "SKU-642",
+    "name": "Puzzle Set - Variant 5",
+    "price": 3409,
+    "stock": 2
+  },
+  {
+    "id": 643,
+    "sku": "SKU-643",
+    "name": "Remote Control Car - Variant 5",
+    "price": 2859,
+    "stock": 63
+  },
+  {
+    "id": 644,
+    "sku": "SKU-644",
+    "name": "Board Game - Variant 5",
+    "price": 1569,
+    "stock": 73
+  },
+  {
+    "id": 645,
+    "sku": "SKU-645",
+    "name": "Soft Toy - Variant 5",
+    "price": 1909,
+    "stock": 27
+  },
+  {
+    "id": 646,
+    "sku": "SKU-646",
+    "name": "Action Figure - Variant 5",
+    "price": 4069,
+    "stock": 58
+  },
+  {
+    "id": 647,
+    "sku": "SKU-647",
+    "name": "Coloring Set - Variant 5",
+    "price": 3609,
+    "stock": 26
+  },
+  {
+    "id": 648,
+    "sku": "SKU-648",
+    "name": "Toy Train - Variant 5",
+    "price": 3219,
+    "stock": 103
+  },
+  {
+    "id": 649,
+    "sku": "SKU-649",
+    "name": "Card Game - Variant 5",
+    "price": 2079,
+    "stock": 3
+  },
+  {
+    "id": 650,
+    "sku": "SKU-650",
+    "name": "Water Gun - Variant 5",
+    "price": 1899,
+    "stock": 66
+  },
+  {
+    "id": 651,
+    "sku": "SKU-651",
+    "name": "Building Blocks - Variant 6",
+    "price": 4819,
+    "stock": 63
+  },
+  {
+    "id": 652,
+    "sku": "SKU-652",
+    "name": "Puzzle Set - Variant 6",
+    "price": 809,
+    "stock": 50
+  },
+  {
+    "id": 653,
+    "sku": "SKU-653",
+    "name": "Remote Control Car - Variant 6",
+    "price": 549,
+    "stock": 140
+  },
+  {
+    "id": 654,
+    "sku": "SKU-654",
+    "name": "Board Game - Variant 6",
+    "price": 3919,
+    "stock": 115
+  },
+  {
+    "id": 655,
+    "sku": "SKU-655",
+    "name": "Soft Toy - Variant 6",
+    "price": 169,
+    "stock": 129
+  },
+  {
+    "id": 656,
+    "sku": "SKU-656",
+    "name": "Action Figure - Variant 6",
+    "price": 2069,
+    "stock": 143
+  },
+  {
+    "id": 657,
+    "sku": "SKU-657",
+    "name": "Coloring Set - Variant 6",
+    "price": 659,
+    "stock": 65
+  },
+  {
+    "id": 658,
+    "sku": "SKU-658",
+    "name": "Toy Train - Variant 6",
+    "price": 1239,
+    "stock": 99
+  },
+  {
+    "id": 659,
+    "sku": "SKU-659",
+    "name": "Card Game - Variant 6",
+    "price": 3459,
+    "stock": 22
+  },
+  {
+    "id": 660,
+    "sku": "SKU-660",
+    "name": "Water Gun - Variant 6",
+    "price": 2509,
+    "stock": 85
+  },
+  {
+    "id": 661,
+    "sku": "SKU-661",
+    "name": "Building Blocks - Variant 7",
+    "price": 4869,
+    "stock": 89
+  },
+  {
+    "id": 662,
+    "sku": "SKU-662",
+    "name": "Puzzle Set - Variant 7",
+    "price": 2399,
+    "stock": 67
+  },
+  {
+    "id": 663,
+    "sku": "SKU-663",
+    "name": "Remote Control Car - Variant 7",
+    "price": 4789,
+    "stock": 101
+  },
+  {
+    "id": 664,
+    "sku": "SKU-664",
+    "name": "Board Game - Variant 7",
+    "price": 3629,
+    "stock": 130
+  },
+  {
+    "id": 665,
+    "sku": "SKU-665",
+    "name": "Soft Toy - Variant 7",
+    "price": 1589,
+    "stock": 88
+  },
+  {
+    "id": 666,
+    "sku": "SKU-666",
+    "name": "Action Figure - Variant 7",
+    "price": 3309,
+    "stock": 130
+  },
+  {
+    "id": 667,
+    "sku": "SKU-667",
+    "name": "Coloring Set - Variant 7",
+    "price": 3939,
+    "stock": 123
+  },
+  {
+    "id": 668,
+    "sku": "SKU-668",
+    "name": "Toy Train - Variant 7",
+    "price": 409,
+    "stock": 112
+  },
+  {
+    "id": 669,
+    "sku": "SKU-669",
+    "name": "Card Game - Variant 7",
+    "price": 4059,
+    "stock": 21
+  },
+  {
+    "id": 670,
+    "sku": "SKU-670",
+    "name": "Water Gun - Variant 7",
+    "price": 2319,
+    "stock": 36
+  },
+  {
+    "id": 671,
+    "sku": "SKU-671",
+    "name": "Building Blocks - Variant 8",
+    "price": 1319,
+    "stock": 0
+  },
+  {
+    "id": 672,
+    "sku": "SKU-672",
+    "name": "Puzzle Set - Variant 8",
+    "price": 1709,
+    "stock": 75
+  },
+  {
+    "id": 673,
+    "sku": "SKU-673",
+    "name": "Remote Control Car - Variant 8",
+    "price": 1439,
+    "stock": 137
+  },
+  {
+    "id": 674,
+    "sku": "SKU-674",
+    "name": "Board Game - Variant 8",
+    "price": 3209,
+    "stock": 57
+  },
+  {
+    "id": 675,
+    "sku": "SKU-675",
+    "name": "Soft Toy - Variant 8",
+    "price": 1879,
+    "stock": 49
+  },
+  {
+    "id": 676,
+    "sku": "SKU-676",
+    "name": "Action Figure - Variant 8",
+    "price": 2039,
+    "stock": 139
+  },
+  {
+    "id": 677,
+    "sku": "SKU-677",
+    "name": "Coloring Set - Variant 8",
+    "price": 4079,
+    "stock": 28
+  },
+  {
+    "id": 678,
+    "sku": "SKU-678",
+    "name": "Toy Train - Variant 8",
+    "price": 1709,
+    "stock": 83
+  },
+  {
+    "id": 679,
+    "sku": "SKU-679",
+    "name": "Card Game - Variant 8",
+    "price": 2809,
+    "stock": 150
+  },
+  {
+    "id": 680,
+    "sku": "SKU-680",
+    "name": "Water Gun - Variant 8",
+    "price": 129,
+    "stock": 89
+  },
+  {
+    "id": 681,
+    "sku": "SKU-681",
+    "name": "Building Blocks - Variant 9",
+    "price": 3509,
+    "stock": 141
+  },
+  {
+    "id": 682,
+    "sku": "SKU-682",
+    "name": "Puzzle Set - Variant 9",
+    "price": 2259,
+    "stock": 58
+  },
+  {
+    "id": 683,
+    "sku": "SKU-683",
+    "name": "Remote Control Car - Variant 9",
+    "price": 1769,
+    "stock": 82
+  },
+  {
+    "id": 684,
+    "sku": "SKU-684",
+    "name": "Board Game - Variant 9",
+    "price": 189,
+    "stock": 77
+  },
+  {
+    "id": 685,
+    "sku": "SKU-685",
+    "name": "Soft Toy - Variant 9",
+    "price": 3639,
+    "stock": 79
+  },
+  {
+    "id": 686,
+    "sku": "SKU-686",
+    "name": "Action Figure - Variant 9",
+    "price": 2479,
+    "stock": 35
+  },
+  {
+    "id": 687,
+    "sku": "SKU-687",
+    "name": "Coloring Set - Variant 9",
+    "price": 709,
+    "stock": 81
+  },
+  {
+    "id": 688,
+    "sku": "SKU-688",
+    "name": "Toy Train - Variant 9",
+    "price": 2099,
+    "stock": 138
+  },
+  {
+    "id": 689,
+    "sku": "SKU-689",
+    "name": "Card Game - Variant 9",
+    "price": 2109,
+    "stock": 75
+  },
+  {
+    "id": 690,
+    "sku": "SKU-690",
+    "name": "Water Gun - Variant 9",
+    "price": 2959,
+    "stock": 76
+  },
+  {
+    "id": 691,
+    "sku": "SKU-691",
+    "name": "Building Blocks - Variant 10",
+    "price": 859,
+    "stock": 118
+  },
+  {
+    "id": 692,
+    "sku": "SKU-692",
+    "name": "Puzzle Set - Variant 10",
+    "price": 109,
+    "stock": 123
+  },
+  {
+    "id": 693,
+    "sku": "SKU-693",
+    "name": "Remote Control Car - Variant 10",
+    "price": 659,
+    "stock": 22
+  },
+  {
+    "id": 694,
+    "sku": "SKU-694",
+    "name": "Board Game - Variant 10",
+    "price": 4939,
+    "stock": 135
+  },
+  {
+    "id": 695,
+    "sku": "SKU-695",
+    "name": "Soft Toy - Variant 10",
+    "price": 459,
+    "stock": 4
+  },
+  {
+    "id": 696,
+    "sku": "SKU-696",
+    "name": "Action Figure - Variant 10",
+    "price": 349,
+    "stock": 93
+  },
+  {
+    "id": 697,
+    "sku": "SKU-697",
+    "name": "Coloring Set - Variant 10",
+    "price": 1879,
+    "stock": 63
+  },
+  {
+    "id": 698,
+    "sku": "SKU-698",
+    "name": "Toy Train - Variant 10",
+    "price": 1989,
+    "stock": 4
+  },
+  {
+    "id": 699,
+    "sku": "SKU-699",
+    "name": "Card Game - Variant 10",
+    "price": 1039,
+    "stock": 39
+  },
+  {
+    "id": 700,
+    "sku": "SKU-700",
+    "name": "Water Gun - Variant 10",
+    "price": 2779,
+    "stock": 29
+  },
+  {
+    "id": 701,
+    "sku": "SKU-701",
+    "name": "Almonds 500g",
+    "price": 3549,
+    "stock": 100
+  },
+  {
+    "id": 702,
+    "sku": "SKU-702",
+    "name": "Cashews 500g",
+    "price": 3099,
+    "stock": 48
+  },
+  {
+    "id": 703,
+    "sku": "SKU-703",
+    "name": "Green Tea",
+    "price": 2359,
+    "stock": 52
+  },
+  {
+    "id": 704,
+    "sku": "SKU-704",
+    "name": "Coffee Powder",
+    "price": 4029,
+    "stock": 24
+  },
+  {
+    "id": 705,
+    "sku": "SKU-705",
+    "name": "Oats 1kg",
+    "price": 3619,
+    "stock": 11
+  },
+  {
+    "id": 706,
+    "sku": "SKU-706",
+    "name": "Honey 500g",
+    "price": 1409,
+    "stock": 85
+  },
+  {
+    "id": 707,
+    "sku": "SKU-707",
+    "name": "Peanut Butter",
+    "price": 1329,
+    "stock": 31
+  },
+  {
+    "id": 708,
+    "sku": "SKU-708",
+    "name": "Pasta Pack",
+    "price": 4559,
+    "stock": 61
+  },
+  {
+    "id": 709,
+    "sku": "SKU-709",
+    "name": "Spice Box",
+    "price": 4349,
+    "stock": 62
+  },
+  {
+    "id": 710,
+    "sku": "SKU-710",
+    "name": "Dark Chocolate",
+    "price": 4359,
+    "stock": 132
+  },
+  {
+    "id": 711,
+    "sku": "SKU-711",
+    "name": "Almonds 500g - Variant 2",
+    "price": 1649,
+    "stock": 64
+  },
+  {
+    "id": 712,
+    "sku": "SKU-712",
+    "name": "Cashews 500g - Variant 2",
+    "price": 4269,
+    "stock": 104
+  },
+  {
+    "id": 713,
+    "sku": "SKU-713",
+    "name": "Green Tea - Variant 2",
+    "price": 4679,
+    "stock": 16
+  },
+  {
+    "id": 714,
+    "sku": "SKU-714",
+    "name": "Coffee Powder - Variant 2",
+    "price": 4229,
+    "stock": 13
+  },
+  {
+    "id": 715,
+    "sku": "SKU-715",
+    "name": "Oats 1kg - Variant 2",
+    "price": 799,
+    "stock": 72
+  },
+  {
+    "id": 716,
+    "sku": "SKU-716",
+    "name": "Honey 500g - Variant 2",
+    "price": 4729,
+    "stock": 143
+  },
+  {
+    "id": 717,
+    "sku": "SKU-717",
+    "name": "Peanut Butter - Variant 2",
+    "price": 1819,
+    "stock": 103
+  },
+  {
+    "id": 718,
+    "sku": "SKU-718",
+    "name": "Pasta Pack - Variant 2",
+    "price": 349,
+    "stock": 119
+  },
+  {
+    "id": 719,
+    "sku": "SKU-719",
+    "name": "Spice Box - Variant 2",
+    "price": 4389,
+    "stock": 41
+  },
+  {
+    "id": 720,
+    "sku": "SKU-720",
+    "name": "Dark Chocolate - Variant 2",
+    "price": 4279,
+    "stock": 105
+  },
+  {
+    "id": 721,
+    "sku": "SKU-721",
+    "name": "Almonds 500g - Variant 3",
+    "price": 1829,
+    "stock": 128
+  },
+  {
+    "id": 722,
+    "sku": "SKU-722",
+    "name": "Cashews 500g - Variant 3",
+    "price": 4889,
+    "stock": 138
+  },
+  {
+    "id": 723,
+    "sku": "SKU-723",
+    "name": "Green Tea - Variant 3",
+    "price": 1519,
+    "stock": 131
+  },
+  {
+    "id": 724,
+    "sku": "SKU-724",
+    "name": "Coffee Powder - Variant 3",
+    "price": 3139,
+    "stock": 114
+  },
+  {
+    "id": 725,
+    "sku": "SKU-725",
+    "name": "Oats 1kg - Variant 3",
+    "price": 2709,
+    "stock": 130
+  },
+  {
+    "id": 726,
+    "sku": "SKU-726",
+    "name": "Honey 500g - Variant 3",
+    "price": 699,
+    "stock": 85
+  },
+  {
+    "id": 727,
+    "sku": "SKU-727",
+    "name": "Peanut Butter - Variant 3",
+    "price": 839,
+    "stock": 2
+  },
+  {
+    "id": 728,
+    "sku": "SKU-728",
+    "name": "Pasta Pack - Variant 3",
+    "price": 4199,
+    "stock": 24
+  },
+  {
+    "id": 729,
+    "sku": "SKU-729",
+    "name": "Spice Box - Variant 3",
+    "price": 1219,
+    "stock": 112
+  },
+  {
+    "id": 730,
+    "sku": "SKU-730",
+    "name": "Dark Chocolate - Variant 3",
+    "price": 4249,
+    "stock": 72
+  },
+  {
+    "id": 731,
+    "sku": "SKU-731",
+    "name": "Almonds 500g - Variant 4",
+    "price": 2639,
+    "stock": 135
+  },
+  {
+    "id": 732,
+    "sku": "SKU-732",
+    "name": "Cashews 500g - Variant 4",
+    "price": 4929,
+    "stock": 110
+  },
+  {
+    "id": 733,
+    "sku": "SKU-733",
+    "name": "Green Tea - Variant 4",
+    "price": 2749,
+    "stock": 88
+  },
+  {
+    "id": 734,
+    "sku": "SKU-734",
+    "name": "Coffee Powder - Variant 4",
+    "price": 3839,
+    "stock": 91
+  },
+  {
+    "id": 735,
+    "sku": "SKU-735",
+    "name": "Oats 1kg - Variant 4",
+    "price": 3939,
+    "stock": 68
+  },
+  {
+    "id": 736,
+    "sku": "SKU-736",
+    "name": "Honey 500g - Variant 4",
+    "price": 2649,
+    "stock": 62
+  },
+  {
+    "id": 737,
+    "sku": "SKU-737",
+    "name": "Peanut Butter - Variant 4",
+    "price": 3039,
+    "stock": 95
+  },
+  {
+    "id": 738,
+    "sku": "SKU-738",
+    "name": "Pasta Pack - Variant 4",
+    "price": 3489,
+    "stock": 60
+  },
+  {
+    "id": 739,
+    "sku": "SKU-739",
+    "name": "Spice Box - Variant 4",
+    "price": 3639,
+    "stock": 102
+  },
+  {
+    "id": 740,
+    "sku": "SKU-740",
+    "name": "Dark Chocolate - Variant 4",
+    "price": 2549,
+    "stock": 9
+  },
+  {
+    "id": 741,
+    "sku": "SKU-741",
+    "name": "Almonds 500g - Variant 5",
+    "price": 2609,
+    "stock": 63
+  },
+  {
+    "id": 742,
+    "sku": "SKU-742",
+    "name": "Cashews 500g - Variant 5",
+    "price": 4619,
+    "stock": 45
+  },
+  {
+    "id": 743,
+    "sku": "SKU-743",
+    "name": "Green Tea - Variant 5",
+    "price": 1749,
+    "stock": 135
+  },
+  {
+    "id": 744,
+    "sku": "SKU-744",
+    "name": "Coffee Powder - Variant 5",
+    "price": 2299,
+    "stock": 28
+  },
+  {
+    "id": 745,
+    "sku": "SKU-745",
+    "name": "Oats 1kg - Variant 5",
+    "price": 1979,
+    "stock": 18
+  },
+  {
+    "id": 746,
+    "sku": "SKU-746",
+    "name": "Honey 500g - Variant 5",
+    "price": 489,
+    "stock": 110
+  },
+  {
+    "id": 747,
+    "sku": "SKU-747",
+    "name": "Peanut Butter - Variant 5",
+    "price": 949,
+    "stock": 6
+  },
+  {
+    "id": 748,
+    "sku": "SKU-748",
+    "name": "Pasta Pack - Variant 5",
+    "price": 2969,
+    "stock": 67
+  },
+  {
+    "id": 749,
+    "sku": "SKU-749",
+    "name": "Spice Box - Variant 5",
+    "price": 3669,
+    "stock": 147
+  },
+  {
+    "id": 750,
+    "sku": "SKU-750",
+    "name": "Dark Chocolate - Variant 5",
+    "price": 2159,
+    "stock": 12
+  },
+  {
+    "id": 751,
+    "sku": "SKU-751",
+    "name": "Almonds 500g - Variant 6",
+    "price": 4729,
+    "stock": 22
+  },
+  {
+    "id": 752,
+    "sku": "SKU-752",
+    "name": "Cashews 500g - Variant 6",
+    "price": 3929,
+    "stock": 69
+  },
+  {
+    "id": 753,
+    "sku": "SKU-753",
+    "name": "Green Tea - Variant 6",
+    "price": 879,
+    "stock": 29
+  },
+  {
+    "id": 754,
+    "sku": "SKU-754",
+    "name": "Coffee Powder - Variant 6",
+    "price": 1069,
+    "stock": 120
+  },
+  {
+    "id": 755,
+    "sku": "SKU-755",
+    "name": "Oats 1kg - Variant 6",
+    "price": 1299,
+    "stock": 18
+  },
+  {
+    "id": 756,
+    "sku": "SKU-756",
+    "name": "Honey 500g - Variant 6",
+    "price": 1109,
+    "stock": 126
+  },
+  {
+    "id": 757,
+    "sku": "SKU-757",
+    "name": "Peanut Butter - Variant 6",
+    "price": 3779,
+    "stock": 142
+  },
+  {
+    "id": 758,
+    "sku": "SKU-758",
+    "name": "Pasta Pack - Variant 6",
+    "price": 429,
+    "stock": 85
+  },
+  {
+    "id": 759,
+    "sku": "SKU-759",
+    "name": "Spice Box - Variant 6",
+    "price": 299,
+    "stock": 92
+  },
+  {
+    "id": 760,
+    "sku": "SKU-760",
+    "name": "Dark Chocolate - Variant 6",
+    "price": 2369,
+    "stock": 129
+  },
+  {
+    "id": 761,
+    "sku": "SKU-761",
+    "name": "Almonds 500g - Variant 7",
+    "price": 2759,
+    "stock": 125
+  },
+  {
+    "id": 762,
+    "sku": "SKU-762",
+    "name": "Cashews 500g - Variant 7",
+    "price": 3739,
+    "stock": 85
+  },
+  {
+    "id": 763,
+    "sku": "SKU-763",
+    "name": "Green Tea - Variant 7",
+    "price": 529,
+    "stock": 111
+  },
+  {
+    "id": 764,
+    "sku": "SKU-764",
+    "name": "Coffee Powder - Variant 7",
+    "price": 2829,
+    "stock": 18
+  },
+  {
+    "id": 765,
+    "sku": "SKU-765",
+    "name": "Oats 1kg - Variant 7",
+    "price": 2599,
+    "stock": 71
+  },
+  {
+    "id": 766,
+    "sku": "SKU-766",
+    "name": "Honey 500g - Variant 7",
+    "price": 3559,
+    "stock": 89
+  },
+  {
+    "id": 767,
+    "sku": "SKU-767",
+    "name": "Peanut Butter - Variant 7",
+    "price": 3879,
+    "stock": 42
+  },
+  {
+    "id": 768,
+    "sku": "SKU-768",
+    "name": "Pasta Pack - Variant 7",
+    "price": 4649,
+    "stock": 46
+  },
+  {
+    "id": 769,
+    "sku": "SKU-769",
+    "name": "Spice Box - Variant 7",
+    "price": 3799,
+    "stock": 27
+  },
+  {
+    "id": 770,
+    "sku": "SKU-770",
+    "name": "Dark Chocolate - Variant 7",
+    "price": 2129,
+    "stock": 6
+  },
+  {
+    "id": 771,
+    "sku": "SKU-771",
+    "name": "Almonds 500g - Variant 8",
+    "price": 349,
+    "stock": 114
+  },
+  {
+    "id": 772,
+    "sku": "SKU-772",
+    "name": "Cashews 500g - Variant 8",
+    "price": 3819,
+    "stock": 47
+  },
+  {
+    "id": 773,
+    "sku": "SKU-773",
+    "name": "Green Tea - Variant 8",
+    "price": 1089,
+    "stock": 141
+  },
+  {
+    "id": 774,
+    "sku": "SKU-774",
+    "name": "Coffee Powder - Variant 8",
+    "price": 3179,
+    "stock": 1
+  },
+  {
+    "id": 775,
+    "sku": "SKU-775",
+    "name": "Oats 1kg - Variant 8",
+    "price": 1159,
+    "stock": 117
+  },
+  {
+    "id": 776,
+    "sku": "SKU-776",
+    "name": "Honey 500g - Variant 8",
+    "price": 3129,
+    "stock": 118
+  },
+  {
+    "id": 777,
+    "sku": "SKU-777",
+    "name": "Peanut Butter - Variant 8",
+    "price": 4949,
+    "stock": 70
+  },
+  {
+    "id": 778,
+    "sku": "SKU-778",
+    "name": "Pasta Pack - Variant 8",
+    "price": 3489,
+    "stock": 15
+  },
+  {
+    "id": 779,
+    "sku": "SKU-779",
+    "name": "Spice Box - Variant 8",
+    "price": 4349,
+    "stock": 62
+  },
+  {
+    "id": 780,
+    "sku": "SKU-780",
+    "name": "Dark Chocolate - Variant 8",
+    "price": 4779,
+    "stock": 136
+  },
+  {
+    "id": 781,
+    "sku": "SKU-781",
+    "name": "Almonds 500g - Variant 9",
+    "price": 2219,
+    "stock": 87
+  },
+  {
+    "id": 782,
+    "sku": "SKU-782",
+    "name": "Cashews 500g - Variant 9",
+    "price": 169,
+    "stock": 114
+  },
+  {
+    "id": 783,
+    "sku": "SKU-783",
+    "name": "Green Tea - Variant 9",
+    "price": 4009,
+    "stock": 131
+  },
+  {
+    "id": 784,
+    "sku": "SKU-784",
+    "name": "Coffee Powder - Variant 9",
+    "price": 4009,
+    "stock": 23
+  },
+  {
+    "id": 785,
+    "sku": "SKU-785",
+    "name": "Oats 1kg - Variant 9",
+    "price": 1909,
+    "stock": 17
+  },
+  {
+    "id": 786,
+    "sku": "SKU-786",
+    "name": "Honey 500g - Variant 9",
+    "price": 2179,
+    "stock": 94
+  },
+  {
+    "id": 787,
+    "sku": "SKU-787",
+    "name": "Peanut Butter - Variant 9",
+    "price": 1739,
+    "stock": 141
+  },
+  {
+    "id": 788,
+    "sku": "SKU-788",
+    "name": "Pasta Pack - Variant 9",
+    "price": 869,
+    "stock": 40
+  },
+  {
+    "id": 789,
+    "sku": "SKU-789",
+    "name": "Spice Box - Variant 9",
+    "price": 4379,
+    "stock": 131
+  },
+  {
+    "id": 790,
+    "sku": "SKU-790",
+    "name": "Dark Chocolate - Variant 9",
+    "price": 2739,
+    "stock": 101
+  },
+  {
+    "id": 791,
+    "sku": "SKU-791",
+    "name": "Almonds 500g - Variant 10",
+    "price": 2909,
+    "stock": 72
+  },
+  {
+    "id": 792,
+    "sku": "SKU-792",
+    "name": "Cashews 500g - Variant 10",
+    "price": 1819,
+    "stock": 121
+  },
+  {
+    "id": 793,
+    "sku": "SKU-793",
+    "name": "Green Tea - Variant 10",
+    "price": 3509,
+    "stock": 89
+  },
+  {
+    "id": 794,
+    "sku": "SKU-794",
+    "name": "Coffee Powder - Variant 10",
+    "price": 2869,
+    "stock": 0
+  },
+  {
+    "id": 795,
+    "sku": "SKU-795",
+    "name": "Oats 1kg - Variant 10",
+    "price": 4539,
+    "stock": 30
+  },
+  {
+    "id": 796,
+    "sku": "SKU-796",
+    "name": "Honey 500g - Variant 10",
+    "price": 3679,
+    "stock": 88
+  },
+  {
+    "id": 797,
+    "sku": "SKU-797",
+    "name": "Peanut Butter - Variant 10",
+    "price": 359,
+    "stock": 110
+  },
+  {
+    "id": 798,
+    "sku": "SKU-798",
+    "name": "Pasta Pack - Variant 10",
+    "price": 4489,
+    "stock": 79
+  },
+  {
+    "id": 799,
+    "sku": "SKU-799",
+    "name": "Spice Box - Variant 10",
+    "price": 829,
+    "stock": 57
+  },
+  {
+    "id": 800,
+    "sku": "SKU-800",
+    "name": "Dark Chocolate - Variant 10",
+    "price": 1439,
+    "stock": 121
+  },
+  {
+    "id": 801,
+    "sku": "SKU-801",
+    "name": "Car Phone Holder",
+    "price": 3859,
+    "stock": 25
+  },
+  {
+    "id": 802,
+    "sku": "SKU-802",
+    "name": "Bike Cover",
+    "price": 1789,
+    "stock": 9
+  },
+  {
+    "id": 803,
+    "sku": "SKU-803",
+    "name": "Car Cleaning Kit",
+    "price": 4089,
+    "stock": 116
+  },
+  {
+    "id": 804,
+    "sku": "SKU-804",
+    "name": "Tyre Inflator",
+    "price": 2019,
+    "stock": 120
+  },
+  {
+    "id": 805,
+    "sku": "SKU-805",
+    "name": "LED Headlight",
+    "price": 4579,
+    "stock": 42
+  },
+  {
+    "id": 806,
+    "sku": "SKU-806",
+    "name": "Seat Cushion",
+    "price": 4769,
+    "stock": 74
+  },
+  {
+    "id": 807,
+    "sku": "SKU-807",
+    "name": "Microfiber Cloth",
+    "price": 679,
+    "stock": 23
+  },
+  {
+    "id": 808,
+    "sku": "SKU-808",
+    "name": "Helmet Lock",
+    "price": 2089,
+    "stock": 12
+  },
+  {
+    "id": 809,
+    "sku": "SKU-809",
+    "name": "USB Car Charger",
+    "price": 1989,
+    "stock": 27
+  },
+  {
+    "id": 810,
+    "sku": "SKU-810",
+    "name": "Bike Gloves",
+    "price": 3979,
+    "stock": 9
+  },
+  {
+    "id": 811,
+    "sku": "SKU-811",
+    "name": "Car Phone Holder - Variant 2",
+    "price": 2899,
+    "stock": 39
+  },
+  {
+    "id": 812,
+    "sku": "SKU-812",
+    "name": "Bike Cover - Variant 2",
+    "price": 3359,
+    "stock": 146
+  },
+  {
+    "id": 813,
+    "sku": "SKU-813",
+    "name": "Car Cleaning Kit - Variant 2",
+    "price": 2959,
+    "stock": 107
+  },
+  {
+    "id": 814,
+    "sku": "SKU-814",
+    "name": "Tyre Inflator - Variant 2",
+    "price": 4949,
+    "stock": 27
+  },
+  {
+    "id": 815,
+    "sku": "SKU-815",
+    "name": "LED Headlight - Variant 2",
+    "price": 4009,
+    "stock": 103
+  },
+  {
+    "id": 816,
+    "sku": "SKU-816",
+    "name": "Seat Cushion - Variant 2",
+    "price": 229,
+    "stock": 137
+  },
+  {
+    "id": 817,
+    "sku": "SKU-817",
+    "name": "Microfiber Cloth - Variant 2",
+    "price": 3449,
+    "stock": 71
+  },
+  {
+    "id": 818,
+    "sku": "SKU-818",
+    "name": "Helmet Lock - Variant 2",
+    "price": 2499,
+    "stock": 33
+  },
+  {
+    "id": 819,
+    "sku": "SKU-819",
+    "name": "USB Car Charger - Variant 2",
+    "price": 1329,
+    "stock": 70
+  },
+  {
+    "id": 820,
+    "sku": "SKU-820",
+    "name": "Bike Gloves - Variant 2",
+    "price": 2569,
+    "stock": 58
+  },
+  {
+    "id": 821,
+    "sku": "SKU-821",
+    "name": "Car Phone Holder - Variant 3",
+    "price": 2629,
+    "stock": 68
+  },
+  {
+    "id": 822,
+    "sku": "SKU-822",
+    "name": "Bike Cover - Variant 3",
+    "price": 3069,
+    "stock": 9
+  },
+  {
+    "id": 823,
+    "sku": "SKU-823",
+    "name": "Car Cleaning Kit - Variant 3",
+    "price": 4999,
+    "stock": 146
+  },
+  {
+    "id": 824,
+    "sku": "SKU-824",
+    "name": "Tyre Inflator - Variant 3",
+    "price": 1429,
+    "stock": 48
+  },
+  {
+    "id": 825,
+    "sku": "SKU-825",
+    "name": "LED Headlight - Variant 3",
+    "price": 1109,
+    "stock": 105
+  },
+  {
+    "id": 826,
+    "sku": "SKU-826",
+    "name": "Seat Cushion - Variant 3",
+    "price": 569,
+    "stock": 141
+  },
+  {
+    "id": 827,
+    "sku": "SKU-827",
+    "name": "Microfiber Cloth - Variant 3",
+    "price": 4209,
+    "stock": 136
+  },
+  {
+    "id": 828,
+    "sku": "SKU-828",
+    "name": "Helmet Lock - Variant 3",
+    "price": 3779,
+    "stock": 9
+  },
+  {
+    "id": 829,
+    "sku": "SKU-829",
+    "name": "USB Car Charger - Variant 3",
+    "price": 2749,
+    "stock": 84
+  },
+  {
+    "id": 830,
+    "sku": "SKU-830",
+    "name": "Bike Gloves - Variant 3",
+    "price": 1199,
+    "stock": 69
+  },
+  {
+    "id": 831,
+    "sku": "SKU-831",
+    "name": "Car Phone Holder - Variant 4",
+    "price": 579,
+    "stock": 140
+  },
+  {
+    "id": 832,
+    "sku": "SKU-832",
+    "name": "Bike Cover - Variant 4",
+    "price": 3939,
+    "stock": 59
+  },
+  {
+    "id": 833,
+    "sku": "SKU-833",
+    "name": "Car Cleaning Kit - Variant 4",
+    "price": 4859,
+    "stock": 92
+  },
+  {
+    "id": 834,
+    "sku": "SKU-834",
+    "name": "Tyre Inflator - Variant 4",
+    "price": 4699,
+    "stock": 74
+  },
+  {
+    "id": 835,
+    "sku": "SKU-835",
+    "name": "LED Headlight - Variant 4",
+    "price": 3239,
+    "stock": 128
+  },
+  {
+    "id": 836,
+    "sku": "SKU-836",
+    "name": "Seat Cushion - Variant 4",
+    "price": 379,
+    "stock": 44
+  },
+  {
+    "id": 837,
+    "sku": "SKU-837",
+    "name": "Microfiber Cloth - Variant 4",
+    "price": 3569,
+    "stock": 4
+  },
+  {
+    "id": 838,
+    "sku": "SKU-838",
+    "name": "Helmet Lock - Variant 4",
+    "price": 2059,
+    "stock": 119
+  },
+  {
+    "id": 839,
+    "sku": "SKU-839",
+    "name": "USB Car Charger - Variant 4",
+    "price": 3669,
+    "stock": 99
+  },
+  {
+    "id": 840,
+    "sku": "SKU-840",
+    "name": "Bike Gloves - Variant 4",
+    "price": 1469,
+    "stock": 7
+  },
+  {
+    "id": 841,
+    "sku": "SKU-841",
+    "name": "Car Phone Holder - Variant 5",
+    "price": 2019,
+    "stock": 48
+  },
+  {
+    "id": 842,
+    "sku": "SKU-842",
+    "name": "Bike Cover - Variant 5",
+    "price": 4459,
+    "stock": 61
+  },
+  {
+    "id": 843,
+    "sku": "SKU-843",
+    "name": "Car Cleaning Kit - Variant 5",
+    "price": 609,
+    "stock": 77
+  },
+  {
+    "id": 844,
+    "sku": "SKU-844",
+    "name": "Tyre Inflator - Variant 5",
+    "price": 2479,
+    "stock": 84
+  },
+  {
+    "id": 845,
+    "sku": "SKU-845",
+    "name": "LED Headlight - Variant 5",
+    "price": 1239,
+    "stock": 72
+  },
+  {
+    "id": 846,
+    "sku": "SKU-846",
+    "name": "Seat Cushion - Variant 5",
+    "price": 1349,
+    "stock": 89
+  },
+  {
+    "id": 847,
+    "sku": "SKU-847",
+    "name": "Microfiber Cloth - Variant 5",
+    "price": 2409,
+    "stock": 110
+  },
+  {
+    "id": 848,
+    "sku": "SKU-848",
+    "name": "Helmet Lock - Variant 5",
+    "price": 4469,
+    "stock": 121
+  },
+  {
+    "id": 849,
+    "sku": "SKU-849",
+    "name": "USB Car Charger - Variant 5",
+    "price": 2099,
+    "stock": 88
+  },
+  {
+    "id": 850,
+    "sku": "SKU-850",
+    "name": "Bike Gloves - Variant 5",
+    "price": 4979,
+    "stock": 11
+  },
+  {
+    "id": 851,
+    "sku": "SKU-851",
+    "name": "Car Phone Holder - Variant 6",
+    "price": 2579,
+    "stock": 140
+  },
+  {
+    "id": 852,
+    "sku": "SKU-852",
+    "name": "Bike Cover - Variant 6",
+    "price": 1019,
+    "stock": 103
+  },
+  {
+    "id": 853,
+    "sku": "SKU-853",
+    "name": "Car Cleaning Kit - Variant 6",
+    "price": 4059,
+    "stock": 29
+  },
+  {
+    "id": 854,
+    "sku": "SKU-854",
+    "name": "Tyre Inflator - Variant 6",
+    "price": 2499,
+    "stock": 87
+  },
+  {
+    "id": 855,
+    "sku": "SKU-855",
+    "name": "LED Headlight - Variant 6",
+    "price": 4649,
+    "stock": 24
+  },
+  {
+    "id": 856,
+    "sku": "SKU-856",
+    "name": "Seat Cushion - Variant 6",
+    "price": 2419,
+    "stock": 83
+  },
+  {
+    "id": 857,
+    "sku": "SKU-857",
+    "name": "Microfiber Cloth - Variant 6",
+    "price": 1289,
+    "stock": 65
+  },
+  {
+    "id": 858,
+    "sku": "SKU-858",
+    "name": "Helmet Lock - Variant 6",
+    "price": 2179,
+    "stock": 70
+  },
+  {
+    "id": 859,
+    "sku": "SKU-859",
+    "name": "USB Car Charger - Variant 6",
+    "price": 1149,
+    "stock": 41
+  },
+  {
+    "id": 860,
+    "sku": "SKU-860",
+    "name": "Bike Gloves - Variant 6",
+    "price": 559,
+    "stock": 0
+  },
+  {
+    "id": 861,
+    "sku": "SKU-861",
+    "name": "Car Phone Holder - Variant 7",
+    "price": 2049,
+    "stock": 81
+  },
+  {
+    "id": 862,
+    "sku": "SKU-862",
+    "name": "Bike Cover - Variant 7",
+    "price": 1769,
+    "stock": 29
+  },
+  {
+    "id": 863,
+    "sku": "SKU-863",
+    "name": "Car Cleaning Kit - Variant 7",
+    "price": 2129,
+    "stock": 73
+  },
+  {
+    "id": 864,
+    "sku": "SKU-864",
+    "name": "Tyre Inflator - Variant 7",
+    "price": 2179,
+    "stock": 61
+  },
+  {
+    "id": 865,
+    "sku": "SKU-865",
+    "name": "LED Headlight - Variant 7",
+    "price": 3599,
+    "stock": 30
+  },
+  {
+    "id": 866,
+    "sku": "SKU-866",
+    "name": "Seat Cushion - Variant 7",
+    "price": 1349,
+    "stock": 80
+  },
+  {
+    "id": 867,
+    "sku": "SKU-867",
+    "name": "Microfiber Cloth - Variant 7",
+    "price": 3619,
+    "stock": 37
+  },
+  {
+    "id": 868,
+    "sku": "SKU-868",
+    "name": "Helmet Lock - Variant 7",
+    "price": 3169,
+    "stock": 23
+  },
+  {
+    "id": 869,
+    "sku": "SKU-869",
+    "name": "USB Car Charger - Variant 7",
+    "price": 3649,
+    "stock": 127
+  },
+  {
+    "id": 870,
+    "sku": "SKU-870",
+    "name": "Bike Gloves - Variant 7",
+    "price": 1489,
+    "stock": 82
+  },
+  {
+    "id": 871,
+    "sku": "SKU-871",
+    "name": "Car Phone Holder - Variant 8",
+    "price": 999,
+    "stock": 107
+  },
+  {
+    "id": 872,
+    "sku": "SKU-872",
+    "name": "Bike Cover - Variant 8",
+    "price": 2809,
+    "stock": 83
+  },
+  {
+    "id": 873,
+    "sku": "SKU-873",
+    "name": "Car Cleaning Kit - Variant 8",
+    "price": 1599,
+    "stock": 58
+  },
+  {
+    "id": 874,
+    "sku": "SKU-874",
+    "name": "Tyre Inflator - Variant 8",
+    "price": 1609,
+    "stock": 5
+  },
+  {
+    "id": 875,
+    "sku": "SKU-875",
+    "name": "LED Headlight - Variant 8",
+    "price": 1639,
+    "stock": 62
+  },
+  {
+    "id": 876,
+    "sku": "SKU-876",
+    "name": "Seat Cushion - Variant 8",
+    "price": 2749,
+    "stock": 92
+  },
+  {
+    "id": 877,
+    "sku": "SKU-877",
+    "name": "Microfiber Cloth - Variant 8",
+    "price": 619,
+    "stock": 130
+  },
+  {
+    "id": 878,
+    "sku": "SKU-878",
+    "name": "Helmet Lock - Variant 8",
+    "price": 999,
+    "stock": 92
+  },
+  {
+    "id": 879,
+    "sku": "SKU-879",
+    "name": "USB Car Charger - Variant 8",
+    "price": 3049,
+    "stock": 70
+  },
+  {
+    "id": 880,
+    "sku": "SKU-880",
+    "name": "Bike Gloves - Variant 8",
+    "price": 1439,
+    "stock": 148
+  },
+  {
+    "id": 881,
+    "sku": "SKU-881",
+    "name": "Car Phone Holder - Variant 9",
+    "price": 3189,
+    "stock": 146
+  },
+  {
+    "id": 882,
+    "sku": "SKU-882",
+    "name": "Bike Cover - Variant 9",
+    "price": 1759,
+    "stock": 1
+  },
+  {
+    "id": 883,
+    "sku": "SKU-883",
+    "name": "Car Cleaning Kit - Variant 9",
+    "price": 2169,
+    "stock": 26
+  },
+  {
+    "id": 884,
+    "sku": "SKU-884",
+    "name": "Tyre Inflator - Variant 9",
+    "price": 4419,
+    "stock": 18
+  },
+  {
+    "id": 885,
+    "sku": "SKU-885",
+    "name": "LED Headlight - Variant 9",
+    "price": 4839,
+    "stock": 58
+  },
+  {
+    "id": 886,
+    "sku": "SKU-886",
+    "name": "Seat Cushion - Variant 9",
+    "price": 3239,
+    "stock": 149
+  },
+  {
+    "id": 887,
+    "sku": "SKU-887",
+    "name": "Microfiber Cloth - Variant 9",
+    "price": 4389,
+    "stock": 47
+  },
+  {
+    "id": 888,
+    "sku": "SKU-888",
+    "name": "Helmet Lock - Variant 9",
+    "price": 4789,
+    "stock": 9
+  },
+  {
+    "id": 889,
+    "sku": "SKU-889",
+    "name": "USB Car Charger - Variant 9",
+    "price": 4529,
+    "stock": 124
+  },
+  {
+    "id": 890,
+    "sku": "SKU-890",
+    "name": "Bike Gloves - Variant 9",
+    "price": 2769,
+    "stock": 146
+  },
+  {
+    "id": 891,
+    "sku": "SKU-891",
+    "name": "Car Phone Holder - Variant 10",
+    "price": 2979,
+    "stock": 141
+  },
+  {
+    "id": 892,
+    "sku": "SKU-892",
+    "name": "Bike Cover - Variant 10",
+    "price": 1609,
+    "stock": 60
+  },
+  {
+    "id": 893,
+    "sku": "SKU-893",
+    "name": "Car Cleaning Kit - Variant 10",
+    "price": 589,
+    "stock": 20
+  },
+  {
+    "id": 894,
+    "sku": "SKU-894",
+    "name": "Tyre Inflator - Variant 10",
+    "price": 2269,
+    "stock": 46
+  },
+  {
+    "id": 895,
+    "sku": "SKU-895",
+    "name": "LED Headlight - Variant 10",
+    "price": 2279,
+    "stock": 30
+  },
+  {
+    "id": 896,
+    "sku": "SKU-896",
+    "name": "Seat Cushion - Variant 10",
+    "price": 1309,
+    "stock": 145
+  },
+  {
+    "id": 897,
+    "sku": "SKU-897",
+    "name": "Microfiber Cloth - Variant 10",
+    "price": 2049,
+    "stock": 48
+  },
+  {
+    "id": 898,
+    "sku": "SKU-898",
+    "name": "Helmet Lock - Variant 10",
+    "price": 159,
+    "stock": 78
+  },
+  {
+    "id": 899,
+    "sku": "SKU-899",
+    "name": "USB Car Charger - Variant 10",
+    "price": 4349,
+    "stock": 88
+  },
+  {
+    "id": 900,
+    "sku": "SKU-900",
+    "name": "Bike Gloves - Variant 10",
+    "price": 679,
+    "stock": 129
+  },
+  {
+    "id": 901,
+    "sku": "SKU-901",
+    "name": "Dog Food 1kg",
+    "price": 3609,
+    "stock": 127
+  },
+  {
+    "id": 902,
+    "sku": "SKU-902",
+    "name": "Cat Food 1kg",
+    "price": 339,
+    "stock": 86
+  },
+  {
+    "id": 903,
+    "sku": "SKU-903",
+    "name": "Pet Shampoo",
+    "price": 3969,
+    "stock": 133
+  },
+  {
+    "id": 904,
+    "sku": "SKU-904",
+    "name": "Chew Toy",
+    "price": 3949,
+    "stock": 111
+  },
+  {
+    "id": 905,
+    "sku": "SKU-905",
+    "name": "Food Bowl",
+    "price": 389,
+    "stock": 106
+  },
+  {
+    "id": 906,
+    "sku": "SKU-906",
+    "name": "Pet Brush",
+    "price": 1209,
+    "stock": 118
+  },
+  {
+    "id": 907,
+    "sku": "SKU-907",
+    "name": "Cat Litter",
+    "price": 2499,
+    "stock": 48
+  },
+  {
+    "id": 908,
+    "sku": "SKU-908",
+    "name": "Dog Leash",
+    "price": 2679,
+    "stock": 93
+  },
+  {
+    "id": 909,
+    "sku": "SKU-909",
+    "name": "Pet Bed",
+    "price": 2319,
+    "stock": 86
+  },
+  {
+    "id": 910,
+    "sku": "SKU-910",
+    "name": "Training Pads",
+    "price": 1589,
+    "stock": 30
+  },
+  {
+    "id": 911,
+    "sku": "SKU-911",
+    "name": "Dog Food 1kg - Variant 2",
+    "price": 2029,
+    "stock": 89
+  },
+  {
+    "id": 912,
+    "sku": "SKU-912",
+    "name": "Cat Food 1kg - Variant 2",
+    "price": 999,
+    "stock": 102
+  },
+  {
+    "id": 913,
+    "sku": "SKU-913",
+    "name": "Pet Shampoo - Variant 2",
+    "price": 2589,
+    "stock": 37
+  },
+  {
+    "id": 914,
+    "sku": "SKU-914",
+    "name": "Chew Toy - Variant 2",
+    "price": 2979,
+    "stock": 25
+  },
+  {
+    "id": 915,
+    "sku": "SKU-915",
+    "name": "Food Bowl - Variant 2",
+    "price": 2389,
+    "stock": 48
+  },
+  {
+    "id": 916,
+    "sku": "SKU-916",
+    "name": "Pet Brush - Variant 2",
+    "price": 4979,
+    "stock": 67
+  },
+  {
+    "id": 917,
+    "sku": "SKU-917",
+    "name": "Cat Litter - Variant 2",
+    "price": 1609,
+    "stock": 150
+  },
+  {
+    "id": 918,
+    "sku": "SKU-918",
+    "name": "Dog Leash - Variant 2",
+    "price": 569,
+    "stock": 82
+  },
+  {
+    "id": 919,
+    "sku": "SKU-919",
+    "name": "Pet Bed - Variant 2",
+    "price": 3569,
+    "stock": 144
+  },
+  {
+    "id": 920,
+    "sku": "SKU-920",
+    "name": "Training Pads - Variant 2",
+    "price": 329,
+    "stock": 100
+  },
+  {
+    "id": 921,
+    "sku": "SKU-921",
+    "name": "Dog Food 1kg - Variant 3",
+    "price": 3079,
+    "stock": 131
+  },
+  {
+    "id": 922,
+    "sku": "SKU-922",
+    "name": "Cat Food 1kg - Variant 3",
+    "price": 1369,
+    "stock": 25
+  },
+  {
+    "id": 923,
+    "sku": "SKU-923",
+    "name": "Pet Shampoo - Variant 3",
+    "price": 979,
+    "stock": 150
+  },
+  {
+    "id": 924,
+    "sku": "SKU-924",
+    "name": "Chew Toy - Variant 3",
+    "price": 1339,
+    "stock": 78
+  },
+  {
+    "id": 925,
+    "sku": "SKU-925",
+    "name": "Food Bowl - Variant 3",
+    "price": 2059,
+    "stock": 13
+  },
+  {
+    "id": 926,
+    "sku": "SKU-926",
+    "name": "Pet Brush - Variant 3",
+    "price": 869,
+    "stock": 106
+  },
+  {
+    "id": 927,
+    "sku": "SKU-927",
+    "name": "Cat Litter - Variant 3",
+    "price": 1159,
+    "stock": 96
+  },
+  {
+    "id": 928,
+    "sku": "SKU-928",
+    "name": "Dog Leash - Variant 3",
+    "price": 2609,
+    "stock": 61
+  },
+  {
+    "id": 929,
+    "sku": "SKU-929",
+    "name": "Pet Bed - Variant 3",
+    "price": 2329,
+    "stock": 47
+  },
+  {
+    "id": 930,
+    "sku": "SKU-930",
+    "name": "Training Pads - Variant 3",
+    "price": 1479,
+    "stock": 126
+  },
+  {
+    "id": 931,
+    "sku": "SKU-931",
+    "name": "Dog Food 1kg - Variant 4",
+    "price": 2379,
+    "stock": 71
+  },
+  {
+    "id": 932,
+    "sku": "SKU-932",
+    "name": "Cat Food 1kg - Variant 4",
+    "price": 619,
+    "stock": 103
+  },
+  {
+    "id": 933,
+    "sku": "SKU-933",
+    "name": "Pet Shampoo - Variant 4",
+    "price": 3799,
+    "stock": 105
+  },
+  {
+    "id": 934,
+    "sku": "SKU-934",
+    "name": "Chew Toy - Variant 4",
+    "price": 3109,
+    "stock": 150
+  },
+  {
+    "id": 935,
+    "sku": "SKU-935",
+    "name": "Food Bowl - Variant 4",
+    "price": 2339,
+    "stock": 116
+  },
+  {
+    "id": 936,
+    "sku": "SKU-936",
+    "name": "Pet Brush - Variant 4",
+    "price": 209,
+    "stock": 64
+  },
+  {
+    "id": 937,
+    "sku": "SKU-937",
+    "name": "Cat Litter - Variant 4",
+    "price": 4579,
+    "stock": 110
+  },
+  {
+    "id": 938,
+    "sku": "SKU-938",
+    "name": "Dog Leash - Variant 4",
+    "price": 2389,
+    "stock": 132
+  },
+  {
+    "id": 939,
+    "sku": "SKU-939",
+    "name": "Pet Bed - Variant 4",
+    "price": 1189,
+    "stock": 33
+  },
+  {
+    "id": 940,
+    "sku": "SKU-940",
+    "name": "Training Pads - Variant 4",
+    "price": 999,
+    "stock": 44
+  },
+  {
+    "id": 941,
+    "sku": "SKU-941",
+    "name": "Dog Food 1kg - Variant 5",
+    "price": 3689,
+    "stock": 18
+  },
+  {
+    "id": 942,
+    "sku": "SKU-942",
+    "name": "Cat Food 1kg - Variant 5",
+    "price": 429,
+    "stock": 27
+  },
+  {
+    "id": 943,
+    "sku": "SKU-943",
+    "name": "Pet Shampoo - Variant 5",
+    "price": 669,
+    "stock": 78
+  },
+  {
+    "id": 944,
+    "sku": "SKU-944",
+    "name": "Chew Toy - Variant 5",
+    "price": 2269,
+    "stock": 140
+  },
+  {
+    "id": 945,
+    "sku": "SKU-945",
+    "name": "Food Bowl - Variant 5",
+    "price": 2169,
+    "stock": 34
+  },
+  {
+    "id": 946,
+    "sku": "SKU-946",
+    "name": "Pet Brush - Variant 5",
+    "price": 3459,
+    "stock": 132
+  },
+  {
+    "id": 947,
+    "sku": "SKU-947",
+    "name": "Cat Litter - Variant 5",
+    "price": 3789,
+    "stock": 134
+  },
+  {
+    "id": 948,
+    "sku": "SKU-948",
+    "name": "Dog Leash - Variant 5",
+    "price": 109,
+    "stock": 67
+  },
+  {
+    "id": 949,
+    "sku": "SKU-949",
+    "name": "Pet Bed - Variant 5",
+    "price": 769,
+    "stock": 116
+  },
+  {
+    "id": 950,
+    "sku": "SKU-950",
+    "name": "Training Pads - Variant 5",
+    "price": 2009,
+    "stock": 61
+  },
+  {
+    "id": 951,
+    "sku": "SKU-951",
+    "name": "Dog Food 1kg - Variant 6",
+    "price": 2179,
+    "stock": 3
+  },
+  {
+    "id": 952,
+    "sku": "SKU-952",
+    "name": "Cat Food 1kg - Variant 6",
+    "price": 2169,
+    "stock": 87
+  },
+  {
+    "id": 953,
+    "sku": "SKU-953",
+    "name": "Pet Shampoo - Variant 6",
+    "price": 1329,
+    "stock": 99
+  },
+  {
+    "id": 954,
+    "sku": "SKU-954",
+    "name": "Chew Toy - Variant 6",
+    "price": 1609,
+    "stock": 45
+  },
+  {
+    "id": 955,
+    "sku": "SKU-955",
+    "name": "Food Bowl - Variant 6",
+    "price": 2489,
+    "stock": 36
+  },
+  {
+    "id": 956,
+    "sku": "SKU-956",
+    "name": "Pet Brush - Variant 6",
+    "price": 4879,
+    "stock": 108
+  },
+  {
+    "id": 957,
+    "sku": "SKU-957",
+    "name": "Cat Litter - Variant 6",
+    "price": 2159,
+    "stock": 74
+  },
+  {
+    "id": 958,
+    "sku": "SKU-958",
+    "name": "Dog Leash - Variant 6",
+    "price": 469,
+    "stock": 13
+  },
+  {
+    "id": 959,
+    "sku": "SKU-959",
+    "name": "Pet Bed - Variant 6",
+    "price": 1269,
+    "stock": 133
+  },
+  {
+    "id": 960,
+    "sku": "SKU-960",
+    "name": "Training Pads - Variant 6",
+    "price": 4219,
+    "stock": 126
+  },
+  {
+    "id": 961,
+    "sku": "SKU-961",
+    "name": "Dog Food 1kg - Variant 7",
+    "price": 3389,
+    "stock": 136
+  },
+  {
+    "id": 962,
+    "sku": "SKU-962",
+    "name": "Cat Food 1kg - Variant 7",
+    "price": 4739,
+    "stock": 60
+  },
+  {
+    "id": 963,
+    "sku": "SKU-963",
+    "name": "Pet Shampoo - Variant 7",
+    "price": 3849,
+    "stock": 85
+  },
+  {
+    "id": 964,
+    "sku": "SKU-964",
+    "name": "Chew Toy - Variant 7",
+    "price": 2859,
+    "stock": 9
+  },
+  {
+    "id": 965,
+    "sku": "SKU-965",
+    "name": "Food Bowl - Variant 7",
+    "price": 3029,
+    "stock": 94
+  },
+  {
+    "id": 966,
+    "sku": "SKU-966",
+    "name": "Pet Brush - Variant 7",
+    "price": 3389,
+    "stock": 39
+  },
+  {
+    "id": 967,
+    "sku": "SKU-967",
+    "name": "Cat Litter - Variant 7",
+    "price": 3819,
+    "stock": 89
+  },
+  {
+    "id": 968,
+    "sku": "SKU-968",
+    "name": "Dog Leash - Variant 7",
+    "price": 1549,
+    "stock": 17
+  },
+  {
+    "id": 969,
+    "sku": "SKU-969",
+    "name": "Pet Bed - Variant 7",
+    "price": 1309,
+    "stock": 133
+  },
+  {
+    "id": 970,
+    "sku": "SKU-970",
+    "name": "Training Pads - Variant 7",
+    "price": 1979,
+    "stock": 20
+  },
+  {
+    "id": 971,
+    "sku": "SKU-971",
+    "name": "Dog Food 1kg - Variant 8",
+    "price": 2569,
+    "stock": 7
+  },
+  {
+    "id": 972,
+    "sku": "SKU-972",
+    "name": "Cat Food 1kg - Variant 8",
+    "price": 1249,
+    "stock": 8
+  },
+  {
+    "id": 973,
+    "sku": "SKU-973",
+    "name": "Pet Shampoo - Variant 8",
+    "price": 3069,
+    "stock": 95
+  },
+  {
+    "id": 974,
+    "sku": "SKU-974",
+    "name": "Chew Toy - Variant 8",
+    "price": 1919,
+    "stock": 125
+  },
+  {
+    "id": 975,
+    "sku": "SKU-975",
+    "name": "Food Bowl - Variant 8",
+    "price": 1069,
+    "stock": 74
+  },
+  {
+    "id": 976,
+    "sku": "SKU-976",
+    "name": "Pet Brush - Variant 8",
+    "price": 2309,
+    "stock": 85
+  },
+  {
+    "id": 977,
+    "sku": "SKU-977",
+    "name": "Cat Litter - Variant 8",
+    "price": 3449,
+    "stock": 53
+  },
+  {
+    "id": 978,
+    "sku": "SKU-978",
+    "name": "Dog Leash - Variant 8",
+    "price": 4499,
+    "stock": 59
+  },
+  {
+    "id": 979,
+    "sku": "SKU-979",
+    "name": "Pet Bed - Variant 8",
+    "price": 2339,
+    "stock": 52
+  },
+  {
+    "id": 980,
+    "sku": "SKU-980",
+    "name": "Training Pads - Variant 8",
+    "price": 2339,
+    "stock": 4
+  },
+  {
+    "id": 981,
+    "sku": "SKU-981",
+    "name": "Dog Food 1kg - Variant 9",
+    "price": 1359,
+    "stock": 66
+  },
+  {
+    "id": 982,
+    "sku": "SKU-982",
+    "name": "Cat Food 1kg - Variant 9",
+    "price": 619,
+    "stock": 89
+  },
+  {
+    "id": 983,
+    "sku": "SKU-983",
+    "name": "Pet Shampoo - Variant 9",
+    "price": 4969,
+    "stock": 110
+  },
+  {
+    "id": 984,
+    "sku": "SKU-984",
+    "name": "Chew Toy - Variant 9",
+    "price": 829,
+    "stock": 100
+  },
+  {
+    "id": 985,
+    "sku": "SKU-985",
+    "name": "Food Bowl - Variant 9",
+    "price": 2349,
+    "stock": 40
+  },
+  {
+    "id": 986,
+    "sku": "SKU-986",
+    "name": "Pet Brush - Variant 9",
+    "price": 819,
+    "stock": 96
+  },
+  {
+    "id": 987,
+    "sku": "SKU-987",
+    "name": "Cat Litter - Variant 9",
+    "price": 499,
+    "stock": 102
+  },
+  {
+    "id": 988,
+    "sku": "SKU-988",
+    "name": "Dog Leash - Variant 9",
+    "price": 4299,
+    "stock": 67
+  },
+  {
+    "id": 989,
+    "sku": "SKU-989",
+    "name": "Pet Bed - Variant 9",
+    "price": 1239,
+    "stock": 51
+  },
+  {
+    "id": 990,
+    "sku": "SKU-990",
+    "name": "Training Pads - Variant 9",
+    "price": 1489,
+    "stock": 62
+  },
+  {
+    "id": 991,
+    "sku": "SKU-991",
+    "name": "Dog Food 1kg - Variant 10",
+    "price": 269,
+    "stock": 37
+  },
+  {
+    "id": 992,
+    "sku": "SKU-992",
+    "name": "Cat Food 1kg - Variant 10",
+    "price": 499,
+    "stock": 103
+  },
+  {
+    "id": 993,
+    "sku": "SKU-993",
+    "name": "Pet Shampoo - Variant 10",
+    "price": 4519,
+    "stock": 33
+  },
+  {
+    "id": 994,
+    "sku": "SKU-994",
+    "name": "Chew Toy - Variant 10",
+    "price": 4159,
+    "stock": 39
+  },
+  {
+    "id": 995,
+    "sku": "SKU-995",
+    "name": "Food Bowl - Variant 10",
+    "price": 2369,
+    "stock": 146
+  },
+  {
+    "id": 996,
+    "sku": "SKU-996",
+    "name": "Pet Brush - Variant 10",
+    "price": 4339,
+    "stock": 119
+  },
+  {
+    "id": 997,
+    "sku": "SKU-997",
+    "name": "Cat Litter - Variant 10",
+    "price": 1529,
+    "stock": 13
+  },
+  {
+    "id": 998,
+    "sku": "SKU-998",
+    "name": "Dog Leash - Variant 10",
+    "price": 2279,
+    "stock": 20
+  },
+  {
+    "id": 999,
+    "sku": "SKU-999",
+    "name": "Pet Bed - Variant 10",
+    "price": 2149,
+    "stock": 91
+  },
+  {
+    "id": 1000,
+    "sku": "SKU-1000",
+    "name": "Training Pads - Variant 10",
+    "price": 199,
+    "stock": 132
+  }
+]
