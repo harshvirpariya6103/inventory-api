@@ -25,3 +25,44 @@ inventory-api/
 ├── products.json   # 1,000-item product dataset
 ├── orders.json     # Auto-generated order records
 └── package.json    # Dependencies and start script
+```
+## API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/` | Serves the interactive web dashboard |
+| `GET` | `/api/status` | Returns API health, total products, and total orders |
+| `GET` | `/products` | Fetches all products (supports `?search=` query) |
+| `GET` | `/products/low-stock` | Lists products with stock below 5 |
+| `POST` | `/products` | Adds a new product (validates fields and unique SKU) |
+| `PATCH` | `/products/:id/stock` | Updates stock count for a specific product |
+| `DELETE` | `/products/:id` | Removes a product by ID |
+| `GET` | `/orders` | Fetches all placed orders |
+| `POST` | `/orders` | Places an order and automatically deducts product stock |
+
+## Run Locally
+
+1. Clone the repository:
+
+    git clone https://github.com/harshvirpariya6103/inventory-api.git
+    cd inventory-api
+
+2. Install dependencies:
+
+    npm install
+
+3. Start the server:
+
+    npm start
+
+4. Open `http://localhost:3000` in your browser.
+
+## Planned Upgrades
+
+- Migrate JSON file storage to **MongoDB** with Mongoose schemas
+- Refactor the dashboard into a modular **React** frontend
+- Add order status transitions (`Shipped`, `Delivered`, `Returned`) with automatic restocking
+
+## Author
+
+**Harsh Virpariya**
